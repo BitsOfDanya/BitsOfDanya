@@ -1,7 +1,6 @@
 <!--
 BITS OF DANYA — PROFILE README
-Goal: technical portfolio, not a widget wall.
-Local SVGs are self-hosted in this repository.
+Facts only: every number below comes from the linked repos or from my CV.
 -->
 
 <div align="center">
@@ -10,448 +9,65 @@ Local SVGs are self-hosted in this repository.
 
 <br/>
 
-<a href="https://t.me/bits_of_danya">
-  <img src="https://img.shields.io/badge/Telegram-@bits__of__danya-111827?style=flat-square&logo=telegram&logoColor=38BDF8" alt="Telegram"/>
-</a>
-<a href="https://github.com/BitsOfDanya">
-  <img src="https://img.shields.io/badge/GitHub-BitsOfDanya-111827?style=flat-square&logo=github&logoColor=F8FAFC" alt="GitHub"/>
-</a>
+<a href="mailto:bitsofdanya@gmail.com"><img src="https://img.shields.io/badge/Email-bitsofdanya@gmail.com-111827?style=flat-square&logo=gmail&logoColor=F8FAFC" alt="Email"/></a>
+<a href="https://t.me/bits_of_danya"><img src="https://img.shields.io/badge/Telegram-@bits__of__danya-111827?style=flat-square&logo=telegram&logoColor=38BDF8" alt="Telegram"/></a>
+<a href="https://www.linkedin.com/in/LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Daniil_Chepko-111827?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+<a href="https://cadio.ru"><img src="https://img.shields.io/badge/Cadio-cadio.ru-111827?style=flat-square&logo=googlechrome&logoColor=F8FAFC" alt="Cadio"/></a>
 
 </div>
 
-<br/>
+## Hi, I'm Daniil 👋
 
-<table width="100%" align="center">
-<tr>
-<td width="63%" valign="top">
+**ML / AI Engineer** from Saint Petersburg. I ship models end to end: data → model → API → UI.
 
-### 30-second profile
+- 🎬 **2 years of production ML at [RUTUBE](https://rutube.ru)** (2023–2025): video classification and tagging, NLP, computer vision, recommendation features.
+- 🚀 **Founder & tech lead** of [Cadio](https://cadio.ru) (sports communities; Go, Next.js, Flutter) and **backend lead** of PolyK (student platform, 6-person team).
+- 🏆 **Captain of hackathon team 5bit:** 3rd place in the final of Moscow's *Leaders of Digital Transformation 2026*, 2nd place in the *CosmoHack 2026* final.
+- 🎓 Computer Science student at Peter the Great St. Petersburg Polytechnic University (graduating 2028).
+- 📫 Open to **ML / LLM Engineer** roles (remote, hybrid or relocation) and to project work.
 
-I'm **Daniil Chepko** — an **ML Engineer, Software Engineer and Tech Lead**.
+## 📌 Featured work
 
-My strongest specialization is production-oriented **Machine Learning**: Computer Vision, video understanding, NLP, embeddings, retrieval and multimodal systems. I care about the part after the experiment too — inference, integration, data flow, latency and how the model behaves inside a real product.
+| Project | What it does | Highlights | Stack |
+|---|---|---|---|
+| **[Vena](https://github.com/BitsOfDanya/Vena)** · 🥉 LDT 2026 | Forecasts incidents in Moscow utility tunnels 6–72 h ahead from 313M sensor events | ECE ≤ 0.038 (calibrated), SHAP explanations, median 24 s from event to forecast | CatBoost, LightGBM, FastAPI, PostgreSQL, Next.js |
+| **[Littora](https://github.com/BitsOfDanya/Littora)** · 🥈 CosmoHack 2026 | Detects floating marine litter on Sentinel-2 imagery and forecasts its drift | F1 0.91, PR-AUC 0.976, 0.08 s per 256×256 tile on CPU | PyTorch → ONNX (RA-U-Net), FastAPI, Next.js, deck.gl |
+| **[KROMA](https://github.com/BitsOfDanya/KROMA)** · CosmoHack 2026 | Wildfire monitoring on VIIRS + Sentinel-2, plus a patrol-planning optimiser | Active-fire F1 0.958; optimal patrol plan catches 26.4% of new fires vs 6.9% for a uniform plan | LightGBM, U-Net, SciPy, FastAPI, Next.js |
+| **[NORD-48](https://github.com/BitsOfDanya/NORD-48)** · CosmoHack 2026 | Resilience simulator for a 48-satellite constellation with a 3D globe | 12/12 reference metrics matched, CatBoost surrogate makes search 4.9× faster, 379 tests | FastAPI, NetworkX, SciPy, CatBoost, three.js |
 
-I also work across **backend, frontend, mobile and infrastructure**. I design APIs and data models, build product interfaces, connect clients, containerize services and make technical decisions across the system.
+**Products and work (private repos, walkthrough on request)**
 
-The common thread is simple: I like taking a difficult product or engineering problem and turning it into a working system.
+- **[Cadio](https://cadio.ru):** finding group workouts and clubs nearby. Go modular monolith (OpenAPI-first, PostGIS), Next.js web app, Flutter app, custom APNs / FCM / RuStore push clients.
+- **PolyK:** super-app for SPbPU students: schedule, reviews, marketplace, chat. Go, PostgreSQL, Redis, WebSocket. k6 load test after optimisation: **1,290 RPS at p95 23 ms** (was 739 RPS at p95 222 ms).
+- **Otmera:** AI contract review for B2B teams. ML service (PDF / DOCX parsing, BM25 + embeddings, LLM via vLLM or YandexGPT) and gRPC contracts with breaking-change checks in CI.
+- **RUTUBE video understanding:** hierarchical classifier (accuracy 0.885), IAB taxonomy classifier on fine-tuned RuBERT (accuracy 0.55 → 0.68), multimodal tagging (YOLOv8, MMAction2).
 
-</td>
-<td width="37%" valign="top">
+## 🏆 Awards
 
-### Engineering scope
+- 🥉 **Leaders of Digital Transformation 2026** (Moscow Mayor's contest): 3rd place in the final. Also a finalist in 2023.
+- 🥈 **CosmoHack 2026:** 2nd place in the final (Moscow).
+- 🥇 **Digital Breakthrough: AI Season 2024:** winner and prize-winner of regional hackathons.
+- **2023:** National Technology Olympiad prize-winner, Kurchatov Tournament winner, 3rd place at RLT.Hack, SechenovTech accelerator finalist.
 
-**Primary**  
-Production ML · AI systems
+## 🛠 Stack
 
-**Strong**  
-Backend · Architecture · Data
+**ML / AI:** Python · PyTorch · Transformers · scikit-learn · CatBoost · LightGBM · ONNX · YOLO · RAG · LangGraph · vLLM
 
-**Product layers**  
-Web · Mobile · APIs · Infrastructure
+**Backend:** Go (Gin, chi, pgx, sqlc) · FastAPI · gRPC · PostgreSQL / PostGIS · Redis · WebSocket
 
-**Working mode**  
-R&D · 0 → 1 · Production delivery
+**Frontend / Mobile:** TypeScript · React · Next.js · Tailwind · Flutter
 
-**Contact**  
-[@bits_of_danya](https://t.me/bits_of_danya)
-
-</td>
-</tr>
-</table>
-
-<table width="100%" align="center">
-<tr>
-<td width="25%" align="center"><b>3+</b><br/><sub>years in production ML</sub></td>
-<td width="25%" align="center"><b>50+</b><br/><sub>hackathon wins & prizes</sub></td>
-<td width="25%" align="center"><b>6</b><br/><sub>engineering directions</sub></td>
-<td width="25%" align="center"><b>0 → 1</b><br/><sub>idea to working product</sub></td>
-</tr>
-</table>
-
-<br/>
-
-<img src="./assets/system-map.svg" width="100%" alt="Engineering system map"/>
-
----
-
-<h2 align="center">SELECTED WORK</h2>
-
-<p align="center">
-<sub>Products and systems that represent the kind of engineering I do.</sub>
-</p>
-
-<table width="100%" align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 01 — Cadio
-**SportsTech platform**
-
-Digital ecosystem for athletes, sports communities, clubs and event organizers. It connects community discovery, events, participant experiences and organizer workflows across web and mobile.
-
-**Engineering surface**  
-Product architecture · web/mobile · backend integration · platform thinking
-
-`SportsTech` `Web` `Mobile` `Community`
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — TrustDesk
-**AI workspace for business**
-
-B2B workspace for document intelligence, organizational knowledge and decision-making. It combines document analysis, retrieval, AI-assisted workflows, risk-oriented flows and collaboration.
-
-**Engineering surface**  
-AI product design · RAG · backend/data · complex business workflows
-
-`AI` `B2B SaaS` `RAG` `Knowledge Work`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 — PolyK
-**University / student ecosystem**
-
-Platform around teachers, reviews, educational materials, mentoring, student requests and community-driven services — turning fragmented university knowledge into a practical digital product.
-
-**Engineering surface**  
-Community product · marketplace mechanics · APIs · platform architecture
-
-`EdTech` `Community` `Marketplace` `Platform`
-
-</td>
-<td width="50%" valign="top">
-
-### 04 — KARETA
-**Gaming community platform**
-
-Mobile-first gaming ecosystem combining profiles, social content, communication, tournaments, marketplace mechanics and user-created experiences.
-
-**Engineering surface**  
-Mobile platform · realtime product flows · social + transactional mechanics
-
-`Gaming` `Mobile` `Social` `Marketplace`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 05 — SmartBloodTest
-**MedTech / image analysis**
-
-Software workflow for laboratory image processing and blood-group phenotyping: image submission, preliminary automated analysis, result presentation and remote validation by a laboratory specialist.
-
-**Engineering surface**  
-Computer Vision · medical workflow · backend · web/mobile integration
-
-`MedTech` `Computer Vision` `Automation` `Workflow`
-
-</td>
-<td width="50%" valign="top">
-
-### 06 — ML / Hackathon R&D
-**Applied engineering under constraints**
-
-Research and product prototypes across Computer Vision, NLP, multimodal ML, retrieval, LLM agents and backend systems — often built under strict time, data or compute constraints.
-
-**Engineering surface**  
-Fast research · architecture · prototype → working demo
-
-`ML` `R&D` `Backend` `Architecture`
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">TECHNICAL SURFACE</h2>
-
-<table width="100%" align="center">
-<tr>
-<td width="33%" valign="top">
-
-### Intelligence
-
-Computer Vision  
-Video Understanding  
-NLP  
-Embeddings  
-Multimodal ML  
-Retrieval / RAG  
-Vector Search  
-Inference
-
-</td>
-<td width="33%" valign="top">
-
-### Software
-
-Backend Services  
-REST / WebSocket APIs  
-Web Products  
-Mobile Apps  
-Databases  
-Workers / Jobs  
-Integrations  
-Product Interfaces
-
-</td>
-<td width="33%" valign="top">
-
-### Systems
-
-System Design  
-Data Modeling  
-Infrastructure  
-CI/CD  
-Deployment  
-Technical Strategy  
-Delivery  
-Tech Leadership
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">STACK</h2>
+**Infra:** Docker · Caddy · Nginx · GitHub Actions · GitLab CI · Prometheus · Grafana · Linux
 
 <div align="center">
 
-<sub>Languages</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,go,ts,js,java,cpp,c,dart,html,css&theme=dark&perline=10" alt="Languages"/>
-
-<br/><br/>
-
-<sub>Frameworks · data · infrastructure</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,react,nextjs,vite,nodejs,fastapi,flutter,tailwind,firebase,postgres,redis,docker,nginx,linux,git,github,githubactions&theme=dark&perline=9" alt="Technology stack"/>
-
-</div>
-
 <br/>
 
-<table width="100%" align="center">
-<tr>
-<td width="50%" valign="top">
+<img src="https://skillicons.dev/icons?i=python,go,ts,pytorch,react,nextjs,fastapi,flutter,postgres,redis,docker,linux&theme=dark&perline=12" alt="Stack"/>
 
-### ML / AI
-
-**Core**  
-`Python` · `C++` · `PyTorch` · `OpenCV`
-
-**Data / classical ML**  
-`NumPy` · `Pandas` · `scikit-learn` · `Feature Engineering`
-
-**Computer Vision**  
-`Image Classification` · `Video Classification` · `Feature Extraction` · `Visual Embeddings`
-
-**NLP / representation learning**  
-`Transformers` · `Text Classification` · `Embeddings` · `Semantic Similarity`
-
-**AI systems**  
-`Multimodal ML` · `RAG` · `LLM APIs` · `LangChain` · `LangGraph` · `Vector Retrieval`
-
-**Production ML**  
-`Training Pipelines` · `Evaluation` · `Inference` · `Model Integration` · `Latency-aware ML`
-
-</td>
-<td width="50%" valign="top">
-
-### Backend / Data
-
-**Languages**  
-`Go` · `Python` · `Java` · `C++`
-
-**Frameworks**  
-`Gin` · `chi` · `FastAPI` · `Node.js`
-
-**Communication**  
-`REST` · `WebSocket` · `OpenAPI / Swagger`
-
-**Data**  
-`PostgreSQL` · `Redis` · `SQL` · `pgvector` · `Vector Search`
-
-**Services**  
-`Authentication` · `Workers` · `Jobs` · `Object Storage` · `Integrations`
-
-**Engineering**  
-`Data Modeling` · `API Contracts` · `Service Design` · `Business Logic`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Frontend
-
-**Languages**  
-`TypeScript` · `JavaScript` · `HTML` · `CSS`
-
-**Core**  
-`React` · `Next.js` · `Vite`
-
-**UI / styling**  
-`Tailwind CSS` · `shadcn/ui` · `Responsive UI` · `Design Systems`
-
-**Product interfaces**  
-`SaaS` · `Dashboards` · `Admin Panels` · `Landing Pages`
-
-**Frontend engineering**  
-`Authentication Flows` · `API Integration` · `Client State` · `Reusable Components`
-
-</td>
-<td width="50%" valign="top">
-
-### Mobile / Infrastructure
-
-**Mobile**  
-`React Native` · `Expo` · `Flutter` · `Dart`
-
-**Platforms**  
-`iOS` · `Android`
-
-**App engineering**  
-`Navigation` · `State Management` · `Authentication` · `API Integration`
-
-**Infrastructure**  
-`Docker` · `Docker Compose` · `Linux` · `Nginx`
-
-**Delivery**  
-`GitHub Actions` · `CI/CD` · `Environment Configuration` · `Deployment`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Extended engineering toolbox</b></summary>
-
-<br/>
-
-<table width="100%" align="center">
-<tr>
-<td width="33%" valign="top">
-
-### Systems
-`C` · `C++` · `Java`
-
-Algorithms  
-Data Structures  
-Computer Networks  
-System Administration  
-Performance Thinking
-
-</td>
-<td width="33%" valign="top">
-
-### Architecture
-System Design  
-API Design  
-Database Design  
-Service Decomposition  
-Integration Design  
-Technical Strategy
-
-</td>
-<td width="33%" valign="top">
-
-### Delivery
-Git / GitHub  
-CI/CD  
-API Documentation  
-Testing Strategy  
-Code Review  
-Release Preparation
-
-</td>
-</tr>
-</table>
-
-</details>
-
----
-
-<h2 align="center">ENGINEERING PRACTICE</h2>
-
-<table width="100%" align="center">
-<tr>
-<td width="25%" valign="top">
-
-### 01 / Frame
-Understand the actual problem, constraints, data and target outcome.
-
-</td>
-<td width="25%" valign="top">
-
-### 02 / Design
-Choose architecture, interfaces and boundaries before adding complexity.
-
-</td>
-<td width="25%" valign="top">
-
-### 03 / Build
-Implement the smallest coherent system that proves the product scenario.
-
-</td>
-<td width="25%" valign="top">
-
-### 04 / Ship
-Integrate the layers, deploy, validate and iterate against reality.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-> **The goal is not to use the maximum number of technologies. The goal is to make the whole system work — clearly, reliably and with a reason for every major technical decision.**
-
----
-
-<h2 align="center">WHAT I BRING</h2>
-
-<table width="100%" align="center">
-<tr>
-<td width="50%" valign="top">
-
-### Cross-layer ownership
-
-I can move between model logic, backend services, data, product UI, mobile clients and deployment without treating them as unrelated worlds.
-
-That is especially useful in **AI products**, where the quality of the final system depends on much more than the model itself.
-
-</td>
-<td width="50%" valign="top">
-
-### Fast technical execution
-
-Hackathons and R&D work trained me to understand unfamiliar domains quickly, cut through unnecessary complexity and get a technically credible scenario working under hard constraints.
-
-The same mindset is useful for **MVPs, prototypes and 0 → 1 product work**.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
+<br/><br/>
 
 <img src="./assets/footer-signal.svg" width="100%" alt="Engineering signal"/>
-
-<br/>
 
 ### Have a hard technical problem worth building?
 
