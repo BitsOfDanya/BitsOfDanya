@@ -77,6 +77,6 @@ Facts only: every number below comes from the linked repos or from my CV.
 
 <br/><br/>
 
-<sub>Daniil Chepko · BitsOfDanya</sub>
+<sub>Daniil</sub>
 
 </div>
