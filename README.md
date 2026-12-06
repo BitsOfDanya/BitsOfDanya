@@ -9,7 +9,7 @@ Facts only: every number below comes from the linked repos or from my CV.
 
 <br/>
 
-**[bitsofdanya@gmail.com](mailto:bitsofdanya@gmail.com)** &nbsp;·&nbsp; **[Telegram @bits_of_danya](https://t.me/bits_of_danya)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/%D0%B4%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB-%D1%87%D0%B5%D0%BF%D0%BA%D0%BE)** &nbsp;·&nbsp; **[cadio.ru](https://cadio.ru)**
+**[bitsofdanya@gmail.com](mailto:bitsofdanya@gmail.com)** &nbsp;·&nbsp; **[Telegram @bits_of_danya](https://t.me/bits_of_danya)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/daniil-chepko)** &nbsp;·&nbsp; **[cadio.ru](https://cadio.ru)**
 
 Saint Petersburg · remote, hybrid or relocation
 
@@ -22,7 +22,7 @@ I'm Daniil, an **ML / AI engineer** who also builds the backend and frontend aro
 - **2 years of production ML at [RUTUBE](https://rutube.ru)** (full-time, 2023–2025): video classification and tagging, NLP, computer vision, features for the recommender.
 - **Now:** ML & full-stack engineer at TrustDesk (AI contract review). Co-founder and tech lead of Cadio, backend lead of PolyK.
 - **Captain of hackathon team 5bit:** 3rd place in the final of Moscow's *Leaders of Digital Transformation 2026*, 2nd place in the *CosmoHack 2026* final.
-- **Mentoring:** track mentor at *AI Challenge 2026* (Sber & AI Alliance Russia), technical expert for RUTUBE's case at *Digital Breakthrough 2024*.
+- **Mentoring:** track mentor at *AI Challenge 2026* (Sber & AI Alliance Russia, Jun–Nov 2026, 3 ML cases), technical expert for RUTUBE's case at *Digital Breakthrough 2024*.
 - 3rd-year student in Information Systems & Technologies at Peter the Great St. Petersburg Polytechnic University.
 
 ## What I work on
@@ -60,8 +60,21 @@ I'm Daniil, an **ML / AI engineer** who also builds the backend and frontend aro
 - **Client work:**
   - cattle-farm video analytics with YOLO11 teacher→student and tracking: a ~47-camera design, 3–5 ms per frame;
   - an AI risk radar for an investor on MOEX data: in a 2020–2026 backtest the max drawdown was −18.1% against −32.8%;
-  - HireMap hiring analytics, with an 80-query eval set and 97% field accuracy.
 - **LLM agents:** a travel assistant on Tutu MCP, Lua code generation with self-repair (True Tech Hack), and an LLM business assistant (Alfa Hack).
+
+## Research & coursework
+
+- **Kadrograf (HireMap):** decision support for IT hiring, a university R&D project (team of 4). I'm first author of the papers for SPbPU Science Week 2026 and InnoTech 2026.
+  - Query parsing was correct in 401 of 412 fields on 80 queries written by a teammate who had not seen the code.
+  - A Monte-Carlo time-to-hire model (hiring-funnel stages, 4,000 runs) stays within 0.29 p.p. of the exact solution.
+  - LLM text is rejected if any number differs from the computed values.
+  - The study covered 1,915 vacancies and 108 scenarios.
+  - Stack: React 19, Go + PostgreSQL + SSE, a Python gRPC service, hh.ru and "Rabota Rossii" APIs.
+- **Wildfire patrol optimisation:** coursework that continues the KROMA hackathon project. The task is to split 40 flight hours a day across 77 districts, using 564k VIIRS hotspots.
+  - I implemented 7 methods from scratch in NumPy: simplex, piecewise-linear programming, gradient projection with Barzilai–Borwein steps, KKT in O(n log n), dynamic programming, and a projection-operator method with a Newton scheme.
+  - Results match SciPy / HiGHS to 1e-15. The KKT method solves the task in 0.04 ms.
+  - The optimal plan catches 26.4% of new fires, against 6.9% for a uniform plan.
+- **Blood-glucose regulation model:** nonlinear ODEs, stability analysis, SimInTech + Python, Monte-Carlo sensitivity analysis.
 
 ## Awards
 
