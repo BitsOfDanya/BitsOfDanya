@@ -1,0 +1,36 @@
+<svg width="1600" height="380" viewBox="0 0 1600 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#070A10"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#101528"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#A3FF12"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".65" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/>
+  </linearGradient>
+</defs>
+<rect width="1600" height="380" rx="28" fill="url(#bg)"/>
+<rect x="40" y="0" width="1520" height="3" fill="url(#accent)"/>
+<rect x="40" y="40" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="68" y="74" width="6" height="74" rx="3" fill="#38BDF8"/>
+<text x="92" y="120" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">2 years</text>
+<text x="92" y="156" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">production ML at RUTUBE</text>
+<rect x="555" y="40" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="583" y="74" width="6" height="74" rx="3" fill="#A3FF12"/>
+<text x="607" y="120" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">3rd place</text>
+<text x="607" y="156" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">Leaders of Digital Transformation 2026</text>
+<rect x="1069" y="40" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="1097" y="74" width="6" height="74" rx="3" fill="#8B5CF6"/>
+<text x="1121" y="120" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">2nd place</text>
+<text x="1121" y="156" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">CosmoHack 2026 final</text>
+<rect x="40" y="202" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="68" y="236" width="6" height="74" rx="3" fill="#38BDF8"/>
+<text x="92" y="282" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">313.5M</text>
+<text x="92" y="318" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">sensor events behind Vena</text>
+<rect x="555" y="202" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="583" y="236" width="6" height="74" rx="3" fill="#EC4899"/>
+<text x="607" y="282" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">F1 0.91</text>
+<text x="607" y="318" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">marine-litter detector, 0.08 s / tile on CPU</text>
+<rect x="1069" y="202" width="491" height="138" rx="18" fill="#0B1120" stroke="#1E293B"/>
+<rect x="1097" y="236" width="6" height="74" rx="3" fill="#A3FF12"/>
+<text x="1121" y="282" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800">1,290 RPS</text>
+<text x="1121" y="318" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22">PolyK backend at p95 23 ms</text>
+</svg>

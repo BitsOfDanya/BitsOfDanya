@@ -1,0 +1,31 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#070A10"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#101528"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#A3FF12"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".65" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="400" rx="24" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="799" height="399" rx="24" stroke="#1E293B"/>
+<rect x="40" y="0" width="720" height="3" fill="url(#accent)"/>
+<text x="40" y="82" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800">Vena</text>
+<rect x="530" y="46" width="230" height="40" rx="20" fill="#0B1120" stroke="#A3FF12"/>
+<text x="645" y="72" text-anchor="middle" fill="#A3FF12" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700">3RD · LDT 2026 FINAL</text>
+<text x="40" y="128" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Incident forecasts for Moscow utility tunnels,</text>
+<text x="40" y="160" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">6–72 hours ahead, live dispatcher view</text>
+<rect x="40" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="60" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">313.5M</text>
+<text x="60" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">sensor events</text>
+<text x="60" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">11,485 channels</text>
+<rect x="285" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="305" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">24 s</text>
+<text x="305" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">median event-to-forecast</text>
+<text x="305" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">(requirement: 300 s)</text>
+<rect x="531" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="551" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">0.70–0.78</text>
+<text x="551" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">top-3 precision</text>
+<text x="551" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">(target: 0.70)</text>
+<text x="40" y="358" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18">CatBoost  ·  LightGBM  ·  DuckDB  ·  FastAPI  ·  Next.js</text>
+</svg>

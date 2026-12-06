@@ -1,0 +1,31 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#070A10"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#101528"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#A3FF12"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".65" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="400" rx="24" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="799" height="399" rx="24" stroke="#1E293B"/>
+<rect x="40" y="0" width="720" height="3" fill="url(#accent)"/>
+<text x="40" y="82" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800">Littora</text>
+<rect x="520" y="46" width="240" height="40" rx="20" fill="#0B1120" stroke="#8B5CF6"/>
+<text x="640" y="72" text-anchor="middle" fill="#8B5CF6" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700">2ND · COSMOHACK FINAL</text>
+<text x="40" y="128" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Floating marine litter on Sentinel-2 imagery</text>
+<text x="40" y="160" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">and its drift forecast for 72 hours</text>
+<rect x="40" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="60" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">F1 0.91</text>
+<text x="60" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">RA-U-Net detector</text>
+<text x="60" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">recall 0.95</text>
+<rect x="285" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="305" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">0.08 s</text>
+<text x="305" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">per 256×256 tile</text>
+<text x="305" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">on CPU (ONNX)</text>
+<rect x="531" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
+<text x="551" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">24 km</text>
+<text x="551" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">median drift error</text>
+<text x="551" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">after 72 h</text>
+<text x="40" y="358" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18">PyTorch → ONNX  ·  FastAPI  ·  Next.js  ·  deck.gl</text>
+</svg>
