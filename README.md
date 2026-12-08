@@ -20,11 +20,11 @@ Facts only: every number below comes from the linked repos, their reports, or my
 
 <br/>
 
-I build ML systems end to end: **the model, the service around it and the interface people use.** Two years of production ML at **[RUTUBE](https://rutube.ru)**, now LLM contract review at TrustDesk and two products where I'm the tech lead. In my spare time I captain the hackathon team **5bit**.
+I build ML systems end to end: **the model, the service around it and the interface people use.** **2.5+ years in production**, including two years of ML at **[RUTUBE](https://rutube.ru)**, now LLM contract review at TrustDesk and two products where I'm the tech lead. In my spare time I captain the hackathon team **5bit**.
 
 <br/>
 
-<img src="./assets/highlights.svg" width="100%" alt="2 years of production ML at RUTUBE · 3rd place, Leaders of Digital Transformation 2026 · 2nd place, CosmoHack 2026 final · 313.5M sensor events · F1 0.91 · 1,290 RPS at p95 23 ms"/>
+<img src="./assets/highlights.svg" width="100%" alt="2.5+ years in production, 2 at RUTUBE · 3rd place, Leaders of Digital Transformation 2026 · 2nd place, CosmoHack 2026 final · 313.5M sensor events · F1 0.91 · 1,290 RPS at p95 23 ms"/>
 
 ## ⚡ What I do
 
@@ -85,10 +85,10 @@ I build ML systems end to end: **the model, the service around it and the interf
 
 **[Cadio](https://cadio.ru)** · *co-founder & tech lead*: a platform for sports communities.
 - Go modular monolith (OpenAPI-first, PostGIS), a Next.js web app and a Flutter app, and our own APNs / FCM / RuStore push clients.
-- **5 partner clubs**, closed beta with **100 users**.
+- Team of **8** with 2 engineers. **5 partner clubs**, closed beta with **100 users**.
 
 **PolyK** · *backend lead*: student super-app for SPbPU.
-- Go, PostgreSQL, Redis, WebSocket. Pilot with **80 students**.
+- Team of about **10**. Go, PostgreSQL, Redis, WebSocket. Pilot with **80 students**.
 - A k6 load test went from **739 RPS at p95 222 ms to 1,290 RPS at p95 23 ms** after optimisation.
 
 **Client projects**
@@ -116,8 +116,8 @@ I build ML systems end to end: **the model, the service around it and the interf
 | CosmoHack 2026, qualifiers | qualified for the final | KROMA · F1 0.881 → 0.960; NORD-48 · N-1 / N-2 passed |
 | True Tech Hack 2026 | — | LocalScript · local-LLM Lua generation: 10 / 10 tasks, 5 / 5 repairs |
 | Tutu MCP case | — | TuTuMCP · LangGraph travel agent, 5 services, 154 tests |
-| Avito ranking competition 2026 | top-40, public LB | LightGBM lambdarank + listwise transformer, NDCG 0.390 |
-| Digital Breakthrough: AI Season 2023–2024 | regional wins every year | flood segmentation on satellite imagery (score 0.93), video object detection, speech recognition |
+| Avito ranking competition 2026 | top-20 teams | LightGBM lambdarank + listwise transformer, NDCG 0.390 |
+| Digital Breakthrough: AI Season 2023–2024 | 🏅 national winner, 3× regional winner | flood segmentation on satellite imagery (score 0.93), video object detection, speech recognition |
 | Leaders of Digital Transformation 2023 | finalist, 5th, team lead | travel-package recommender |
 
 <details>
@@ -129,7 +129,7 @@ I build ML systems end to end: **the model, the service around it and the interf
 - All-Russian Engineering Challenge and the Kurchatov Tournament: winner.
 - Antihackathon: 1st place.
 - RLT.Hack: 3rd place.
-- SechenovTech accelerator: finalist; SmartBlood Test won a grant.
+- SechenovTech accelerator (Sechenov University): finalist; SmartBlood Test won a grant and press coverage.
 - Neva CTF.
 
 **Also competed, as captain of 5bit:**
