@@ -33,6 +33,7 @@ I build ML systems end to end: **the model, the service around it and the interf
 | 🧠 **Machine learning** | NLP and text classification, computer vision on video and satellite imagery, ranking and recommendations, time-series forecasting, calibration and evaluation |
 | 🤖 **LLM systems** | RAG, agents on LangGraph and MCP, structured output, self-repairing code generation, self-hosted models on vLLM / Ollama, eval sets |
 | ⚙️ **Backend** | Go and Python services, gRPC + protobuf contracts, PostgreSQL / PostGIS, Redis, Kafka, WebSocket, load testing |
+| 🔐 **Security** | OAuth 2.0 / OIDC with PKCE, JWT with refresh-token rotation, TOTP MFA, argon2id, RBAC and audit logs, upload scanning, encrypted backups, govulncheck in CI |
 | 🖥️ **Product** | Next.js / React dashboards and web apps, Flutter mobile apps, maps with MapLibre and deck.gl |
 | 🚀 **Delivery** | Docker, Kubernetes, MLflow, Airflow, CI/CD on GitHub Actions and GitLab CI, Prometheus + Grafana |
 | 📐 **Maths** | convex and linear optimisation, Monte-Carlo simulation, statistics and A/B tests |
