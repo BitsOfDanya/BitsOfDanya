@@ -19,6 +19,9 @@ jobs:
           persist-credentials: false
           sparse-checkout: .github
 
+      - name: Prepare writable output before the container starts
+        run: mkdir -p dist
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
