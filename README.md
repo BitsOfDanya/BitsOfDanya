@@ -1,4 +1,7 @@
-<img src="./assets/hero.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · TrustDesk, ex-RUTUBE · Captain of 5bit">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/portrait-small.svg">
+  <img src="./assets/portrait.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · Cadio, PolyK, berestor · ex-RUTUBE · Captain of 5bit">
+</picture>
 
 <p align="center">
   <b>Open to project work &amp; part-time roles</b> &nbsp; · &nbsp;
@@ -7,32 +10,32 @@
   <a href="https://www.linkedin.com/in/daniil-chepko/">LinkedIn</a>
 </p>
 
-At **RUTUBE**, I worked on video tagging and recommendations. Combining text and video cut manual labelling in half. Now I build **TrustDesk**, where you can ask a question about a contract and jump to the relevant clause.
+I spent two years at **RUTUBE** working on video tagging and recommendations. Combining text and video cut manual labelling in half.
 
-I also co-founded **Cadio** to help people find teammates for a workout, and I lead backend development for **PolyK**, a student app at my university.
+I co-founded **Cadio** to help people find training partners, lead backend development for **PolyK** at my university, and build AI tools for reviewing contracts at **berestor**. I also take on client projects and make games and music players for fun.
 
-### Projects I built with 5bit
+### Hackathons with 5bit
 
 <p align="center">
-  <a href="https://github.com/BitsOfDanya/Vena"><img src="./assets/card-vena.svg" width="49%" alt="Vena · forecasting tunnel incidents from 313.5M events · 3rd in the 2026 Moscow Leaders of Digital Transformation final"></a>
-  <a href="https://github.com/BitsOfDanya/Littora"><img src="./assets/card-littora.svg" width="49%" alt="Littora · marine litter detection and drift forecasting · F1 0.91 · 2nd in the CosmoHack 2026 final"></a>
+  <a href="https://github.com/BitsOfDanya/Vena"><img src="./assets/vena.svg" width="405" alt="Vena · forecasting tunnel incidents from 313.5M events · 3rd in the 2026 Moscow Leaders of Digital Transformation final"></a>
+  <a href="https://github.com/BitsOfDanya/Littora"><img src="./assets/littora.svg" width="405" alt="Littora · marine litter detection and drift forecasting · F1 0.91 · 2nd in the CosmoHack 2026 final"></a>
   <br>
-  <a href="https://github.com/BitsOfDanya/KROMA"><img src="./assets/card-kroma.svg" width="49%" alt="KROMA · wildfire mapping and patrol planning · active-fire F1 0.96"></a>
-  <a href="https://github.com/BitsOfDanya/NORD-48"><img src="./assets/card-nord48.svg" width="49%" alt="NORD-48 · tested every pair of satellite failures in a 48-satellite network"></a>
+  <a href="https://github.com/BitsOfDanya/KROMA"><img src="./assets/kroma.svg" width="405" alt="KROMA · wildfire mapping and patrol planning · active-fire F1 0.96"></a>
+  <a href="https://github.com/BitsOfDanya/NORD-48"><img src="./assets/nord48.svg" width="405" alt="NORD-48 · tested every pair of satellite failures in a 48-satellite network"></a>
 </p>
 
 <details>
-<summary><b>Production work</b> · video ML, contract review, web &amp; mobile</summary>
+<summary><b>Product work</b> · ML, web &amp; mobile</summary>
 
 - **RUTUBE** · ML engineer, 2023–25. My first-level video classifier reached **0.885 accuracy** against a 0.72 baseline. For a separate IAB taxonomy with 30 categories, fine-tuning RuBERT improved accuracy from 0.55 to 0.68. I also worked on YOLO and MMAction2 tagging and features for recommendations.
-- **TrustDesk** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
+- **berestor** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
 - **Cadio** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
 - **PolyK** · I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
 
 </details>
 
 <details>
-<summary><b>Client projects</b> · video analytics, data tools &amp; apps</summary>
+<summary><b>Client projects</b> · cameras, data &amp; apps</summary>
 
 - **Farm cameras** · Cattle counting, feed deliveries and Telegram alerts using YOLO11, tracking and RTSP. I surveyed 17 cameras and designed the system for about 47.
 - **Marketplace research** · Built a Wildberries review pipeline that turns complaints into product recommendations. The pilot covered four listings with 19,231 reviews, including a 520-review sample for LLM analysis.
@@ -44,7 +47,7 @@ Client code stays private. [Ask me for a walkthrough](https://t.me/bits_of_danya
 </details>
 
 <details>
-<summary><b>Competitions &amp; mentoring</b> · 25+ events, 15+ prizes</summary>
+<summary><b>25+ competitions</b> · 15+ prizes &amp; mentoring</summary>
 
 I captain **5bit**. Two projects I led in 2026 took us from underground tunnels to satellite imagery.
 
@@ -59,7 +62,7 @@ Earlier highlights include the National Technology Olympiad, a Kurchatov Tournam
 </details>
 
 <details>
-<summary><b>Research &amp; tools</b> · optimisation, ML systems and engineering</summary>
+<summary><b>Research, education &amp; stack</b></summary>
 
 I'm studying Information Systems and Technologies at **Peter the Great St. Petersburg Polytechnic University** (2024–28). Before that I spent two years learning Python backend development at Yandex Lyceum.
 
@@ -78,10 +81,13 @@ Russian · English B2 · German A2. Away from the keyboard, I play football and 
 
 <br>
 
-<img src="./assets/on-repeat.svg" width="100%" alt="On repeat · flow in a hurricane (GTA VI) by VIZIOFF · animated vinyl">
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/record-small.svg">
+  <img src="./assets/on-repeat.svg" width="100%" alt="On repeat · flow in a hurricane (GTA VI) by VIZIOFF · animated vinyl">
+</picture>
 
 <details>
-<summary>One more animation · my contribution graph</summary>
+<summary>Contribution snake</summary>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake.svg" width="100%" alt="Snake passing through my GitHub contributions">
