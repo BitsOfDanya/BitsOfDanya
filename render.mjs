@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 const folder = fileURLToPath(new URL('./assets/', import.meta.url));
 const portrait = process.argv[2] ? readFileSync(process.argv[2]).toString('base64')
-  : readFileSync(folder+'portrait.svg','utf8').match(/base64,([^"]+)/)[1];
+  : readFileSync(folder+'whoami.svg','utf8').match(/base64,([^"]+)/)[1];
 const ink='#0d121a', light='#f5f7fa', dim='#a4b4c8', mint='#77efbf', gold='#ffbc77', sky='#77ccff';
 const mono="Menlo,Consolas,'Liberation Mono',monospace";
 const sans="Helvetica Neue,Helvetica,Arial,sans-serif";
@@ -76,10 +76,10 @@ const hero=rect(0,0,960,358,ink)+rect(0,0,960,42,'#1a2230')+
  label(277,154,24,'ML Engineer',mint,700,mono)+label(453,154,22,'/  Python + Go',dim)+
  group('translate(837 72) scale(4.25)','<g class="float">'+monkey+cup+laptop+'</g>')+
  rect(278,180,650,1,'#2b3746')+
- [['apps','Cadio · PolyK · berestor'],['prev','RUTUBE · 2 years in video ML'],['team','5bit · captain'],['home','Saint Petersburg, RU']].map(([k,v],i)=>
+ [['apps','Cadio. · PolyK · berestor'],['prev','RUTUBE · 2 years in video ML'],['team','5bit · captain'],['home','Saint Petersburg, RU']].map(([k,v],i)=>
  label(278,214+i*34,19,k,gold)+label(363,214+i*34,19,v)).join('')+
  rect(602,300,10,19,mint,0,'class="blink"');
-save('portrait',960,358,'Daniil Chepko · ML Engineer · Saint Petersburg',hero);
+save('whoami',960,358,'Daniil Chepko · ML Engineer · Saint Petersburg',hero);
 
 // Project illustrations are drawn in a 140 x 140 local coordinate system.
 const stars=(c)=>many(18,i=>dot((i*71+13)%137,(i**2*11+19)%137,i%4===0?1.7:.9,c,i%2?'opacity=".45"':'class="pulse"'));

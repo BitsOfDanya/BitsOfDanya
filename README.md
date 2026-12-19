@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/portrait-small.svg">
-  <img src="./assets/portrait.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · Cadio, PolyK, berestor · ex-RUTUBE · Captain of 5bit">
+  <img src="./assets/whoami.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · Cadio. · PolyK · berestor · ex-RUTUBE · Captain of 5bit">
 </picture>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 I spent two years at **RUTUBE** working on video tagging and recommendations. Combining text and video cut manual labelling in half.
 
-I co-founded **Cadio** to help people find training partners, lead backend development for **PolyK** at my university, and build AI tools for reviewing contracts at **berestor**. I also take on client projects and make games and music players for fun.
+I co-founded **[Cadio.](https://github.com/Cadio-Team)** to help people find training partners. I also lead backend development for **PolyK**, build contract review tools with **berestor** and take on ML and full-stack projects.
 
 ### Hackathons with 5bit
 
@@ -29,7 +29,7 @@ I co-founded **Cadio** to help people find training partners, lead backend devel
 
 - **RUTUBE** · ML engineer, 2023–25. My first-level video classifier reached **0.885 accuracy** against a 0.72 baseline. For a separate IAB taxonomy with 30 categories, fine-tuning RuBERT improved accuracy from 0.55 to 0.68. I also worked on YOLO and MMAction2 tagging and features for recommendations.
 - **berestor** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
-- **Cadio** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
+- **[Cadio.](https://github.com/Cadio-Team)** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
 - **PolyK** · I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
 
 </details>
@@ -47,15 +47,17 @@ Client code stays private. [Ask me for a walkthrough](https://t.me/bits_of_danya
 </details>
 
 <details>
-<summary><b>25+ competitions</b> · 15+ prizes &amp; mentoring</summary>
+<summary><b>Hackathons &amp; mentoring</b> · 15+ prizes</summary>
 
-I captain **5bit**. Two projects I led in 2026 took us from underground tunnels to satellite imagery.
+I captain **5bit** and have taken part in 25+ hackathons and olympiads.
 
 - **3rd, Leaders of Digital Transformation, Moscow** · I worked on ML and backend for Vena. We forecast incidents 6–72 hours ahead across 78 sites. Median time from a sensor event to a fresh forecast was **24 seconds**.
 - **2nd, CosmoHack** · For Littora I worked on ML and the full stack. We detected floating debris on Sentinel-2 imagery in **80 ms per tile on CPU** and forecast its drift for 72 hours.
 - **Digital Breakthrough** · National winner and three regional wins. I also served as a technical expert on RUTUBE’s video description challenge in 2024.
 - **AI Challenge 2026** · Mentored the student track across three ML cases.
 - **More builds** · TuTuMCP, a travel agent with LangGraph and five Python services. LocalScript, a local LLM that tests and repairs Lua code. Top 20 in Avito’s 2026 ranking competition.
+
+I also built **Dozhim**, a chat assistant that turns text, voice notes and photos into orders and payment requests via YooKassa MCP.
 
 Earlier highlights include the National Technology Olympiad, a Kurchatov Tournament win, 3rd at RLT.Hack and a grant for SmartBlood Test.
 
@@ -79,7 +81,9 @@ Russian · English B2 · German A2. Away from the keyboard, I play football and 
 
 </details>
 
-<br>
+### After hours
+
+I make games and music apps. **Wave by Narrowbird** is my Flutter player for local files. It remembers your queue, even after a restart. [WildWorld](https://github.com/BitsOfDanya/WildWorld) is an earlier game I wrote in Python with Pygame.
 
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/record-small.svg">
