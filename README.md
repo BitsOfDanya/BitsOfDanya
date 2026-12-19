@@ -4,10 +4,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://t.me/bits_of_danya"><img width="141" src="./assets/link-telegram.svg" alt="Telegram"></a>
-  <a href="https://www.linkedin.com/in/daniil-chepko/"><img width="141" src="./assets/link-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://gitlab.com/bitsofdanya"><img width="141" src="./assets/link-gitlab.svg" alt="GitLab"></a>
-  <a href="mailto:bitsofdanya@gmail.com"><img width="141" src="./assets/link-email.svg" alt="Email"></a>
+  <a href="https://t.me/bits_of_danya"><img width="145" src="./assets/link-telegram.svg" alt="Telegram"></a>&nbsp;<a href="https://www.linkedin.com/in/daniil-chepko/"><img width="145" src="./assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/bitsofdanya"><img width="145" src="./assets/link-gitlab.svg" alt="GitLab"></a>&nbsp;<a href="mailto:bitsofdanya@gmail.com"><img width="145" src="./assets/link-email.svg" alt="Email"></a>
 </p>
 
 I spent two years at **RUTUBE** working on video tagging and recommendations. Combining text and video cut manual labelling in half.
@@ -29,7 +27,7 @@ I co-founded **[Cadio.](https://github.com/Cadio-Team)**, lead **PolyK** and bui
   <a href="https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#voice-search"><img src="./assets/voices.svg" width="405" alt="Voice search · how we ranked recordings across 11,053 voices"></a>
 </p>
 
-[More hackathon stories · Avito, Alfa Hack, IT_ONE, VK and more →](https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#more-experiments)
+[Explore eight hackathon problems and solutions →](https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#more-experiments)
 
 
 <details>
@@ -98,6 +96,6 @@ I make games and music apps. **Wave by Narrowbird** is my Flutter player for loc
   <img src="./assets/on-repeat.svg" width="100%" alt="On repeat · flow in a hurricane (GTA VI) by VIZIOFF · animated vinyl">
 </picture>
 
-### GitHub contributions
+### GitHub contributions · updated daily
 
-<a href="https://github.com/BitsOfDanya?tab=overview#year-list-container"><img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/activity.svg" width="100%" alt="Daily GitHub activity · contributions over the past year, active days and contributions over the past 30 days · animated snake"></a>
+<a href="https://github.com/BitsOfDanya/BitsOfDanya/actions/workflows/snake.yml"><img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/activity.svg" width="100%" alt="Daily GitHub activity · contributions over the past year, active days and contributions over the past 30 days · animated snake"></a>
