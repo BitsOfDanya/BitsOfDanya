@@ -14,6 +14,11 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
@@ -22,10 +27,18 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=%238B5CF6
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23A3FF12&color_dots=%230d1117,%2317292f,%230b6477,%2300a7c4,%2338BDF8
 
+      - name: Add contribution totals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -F owner="$GITHUB_REPOSITORY_OWNER" \
+            -f query='query($owner:String!){user(login:$owner){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount}}}}}}' \
+            --jq '.data.user.contributionsCollection.contributionCalendar' | node .github/activity.mjs
+
       - name: Publish generated assets
         uses: crazy-max/ghaction-github-pages@v4
         with:
           build_dir: dist
-          branch: output
+          target_branch: gh-pages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
