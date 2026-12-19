@@ -1,31 +1,37 @@
-<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#070A10"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#101528"/>
-  </linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#A3FF12"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".65" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/>
-  </linearGradient>
-</defs>
-<rect width="800" height="400" rx="24" fill="url(#bg)"/>
-<rect x=".5" y=".5" width="799" height="399" rx="24" stroke="#1E293B"/>
-<rect x="40" y="0" width="720" height="3" fill="url(#accent)"/>
-<text x="40" y="82" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800">KROMA</text>
-<rect x="592" y="46" width="168" height="40" rx="20" fill="#0B1120" stroke="#38BDF8"/>
-<text x="676" y="72" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700">COSMOHACK 2026</text>
-<text x="40" y="128" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Wildfire monitoring on VIIRS + Sentinel-2</text>
-<text x="40" y="160" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">and optimal air-patrol planning</text>
-<rect x="40" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="60" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">0.881 → 0.960</text>
-<text x="60" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">active-fire F1 with</text>
-<text x="60" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">hard-negative mining</text>
-<rect x="285" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="305" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">27.5M</text>
-<text x="305" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">pixels, 0.035% fire</text>
-<text x="305" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">644 scenes</text>
-<rect x="531" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="551" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">7 solvers</text>
-<text x="551" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">simplex … KKT, DP</text>
-<text x="551" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">KKT in 0.04 ms</text>
-<text x="40" y="358" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18">LightGBM  ·  U-Net  ·  NumPy / SciPy  ·  FastAPI  ·  Next.js</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="196" viewBox="0 0 480 196" role="img">
+<title>KROMA · Wildfire mapping · F1 0.96 · 27.5M pixels</title>
+<defs><style>
+@keyframes blink{0%,46%{opacity:1}50%,97%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes sound{0%,100%{transform:scaleY(.4)}32%{transform:scaleY(.96)}72%{transform:scaleY(.65)}}
+@keyframes drift{to{stroke-dashoffset:-44}}
+.blink{animation:blink 1.25s steps(1,end) infinite}
+.float{animation:float 4s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.orbit{animation:rotate 18s linear infinite}
+.spin{animation:rotate 6s linear infinite}
+.stream{animation:drift 2.8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="frame"><rect x="0" y="0" width="480" height="196" rx="16" fill="#0d121a" /></clipPath><linearGradient id="wash" x2="1" y2="0"><stop stop-color="#101620"/><stop offset="1" stop-color="#362326"/></linearGradient><linearGradient id="scan" x2="0" y2="1"><stop stop-color="#357379"/><stop offset="1" stop-color="#79f9ce"/></linearGradient></defs>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="480" height="196" rx="0" fill="url(#wash)" /><text x="22" y="39" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="16" text-anchor="start" fill="#ffbc77" >EARTH OBSERVATION</text>
+<text x="21" y="91" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="40" text-anchor="start" fill="#f5f7fa" >KROMA</text>
+<text x="22" y="126" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="400" font-size="20" text-anchor="start" fill="#edeff5" >Wildfire mapping</text>
+<text x="22" y="168" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="17" text-anchor="start" fill="#ffbc77" >F1 0.96 · 27.5M pixels</text>
+<g transform="translate(325 29) scale(.94)" ><circle cx="94" cy="40" r="26" fill="#ffb06b" /><path d="M0 78L47 21L88 66L111 51L140 88V130H0Z" fill="#414055" /><path d="M26 47L47 21L69 46L51 38L44 45L39 39Z" fill="#edd9ba" /><g transform="translate(6 113) scale(0.7)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(27 101) scale(1.1099999999999999)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(48 113) scale(1.52)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(69 101) scale(0.7)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(90 113) scale(1.1099999999999999)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(111 101) scale(1.52)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(132 113) scale(0.7)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#586054" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#586054" /></g>
+<g transform="translate(7 135) scale(1.1)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#233e3b" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#233e3b" /></g>
+<g transform="translate(39 135) scale(1.3900000000000001)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#233e3b" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#233e3b" /></g>
+<g transform="translate(71 135) scale(1.6800000000000002)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#233e3b" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#233e3b" /></g>
+<g transform="translate(103 135) scale(1.1)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#233e3b" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#233e3b" /></g>
+<g transform="translate(135 135) scale(1.3900000000000001)" ><rect x="-2" y="-11" width="4" height="12" rx="0" fill="#233e3b" /><path d="M0-52L-12-31H-7L-16-19H-9L-19-7H19L9-19H16L7-31H12Z" fill="#233e3b" /></g>
+<g transform="translate(67 130)" ><g class="float"><path d="M0 0C-33 0-30-27-20-42Q-20-30-13-29Q-4-38-6-62Q12-53 13-30Q19-33 19-40C35-15 20 0 0 0" fill="#fa7047" /><path d="M-2 0Q-22-4-9-28Q-7-19-4-19Q3-24 3-36Q24-3-2 0" fill="#ffcf70" /></g></g>
+<circle cx="50" cy="46" r="2" fill="#ffbc77" class="pulse"/><circle cx="58" cy="57" r="2" fill="#ffbc77" class="pulse"/><circle cx="66" cy="68" r="2" fill="#ffbc77" class="pulse"/><circle cx="74" cy="56" r="2" fill="#ffbc77" class="pulse"/><circle cx="82" cy="67" r="2" fill="#ffbc77" class="pulse"/></g>
+</g>
+<rect x="0.75" y="0.75" width="478.5" height="194.5" rx="15.5" fill="none" stroke="#8a9bb5" stroke-opacity=".25" stroke-width="1.5"/>
 </svg>

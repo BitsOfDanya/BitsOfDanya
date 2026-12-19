@@ -1,31 +1,27 @@
-<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#070A10"/><stop offset=".5" stop-color="#0B1020"/><stop offset="1" stop-color="#101528"/>
-  </linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop stop-color="#A3FF12"/><stop offset=".3" stop-color="#38BDF8"/><stop offset=".65" stop-color="#8B5CF6"/><stop offset="1" stop-color="#EC4899"/>
-  </linearGradient>
-</defs>
-<rect width="800" height="400" rx="24" fill="url(#bg)"/>
-<rect x=".5" y=".5" width="799" height="399" rx="24" stroke="#1E293B"/>
-<rect x="40" y="0" width="720" height="3" fill="url(#accent)"/>
-<text x="40" y="82" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800">Littora</text>
-<rect x="520" y="46" width="240" height="40" rx="20" fill="#0B1120" stroke="#8B5CF6"/>
-<text x="640" y="72" text-anchor="middle" fill="#8B5CF6" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="17" font-weight="700">2ND · COSMOHACK FINAL</text>
-<text x="40" y="128" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">Floating marine litter on Sentinel-2 imagery</text>
-<text x="40" y="160" fill="#CBD5E1" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24">and its drift forecast for 72 hours</text>
-<rect x="40" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="60" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">F1 0.91</text>
-<text x="60" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">RA-U-Net detector</text>
-<text x="60" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">recall 0.95</text>
-<rect x="285" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="305" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">0.08 s</text>
-<text x="305" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">per 256×256 tile</text>
-<text x="305" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">on CPU (ONNX)</text>
-<rect x="531" y="198" width="229" height="112" rx="14" fill="#0B1120" stroke="#1E293B"/>
-<text x="551" y="246" fill="#F8FAFC" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800">24 km</text>
-<text x="551" y="276" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">median drift error</text>
-<text x="551" y="298" fill="#94A3B8" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17">after 72 h</text>
-<text x="40" y="358" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18">PyTorch → ONNX  ·  FastAPI  ·  Next.js  ·  deck.gl</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="196" viewBox="0 0 480 196" role="img">
+<title>Littora · Marine litter detection · F1 0.91 · 72h drift</title>
+<defs><style>
+@keyframes blink{0%,46%{opacity:1}50%,97%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes sound{0%,100%{transform:scaleY(.4)}32%{transform:scaleY(.96)}72%{transform:scaleY(.65)}}
+@keyframes drift{to{stroke-dashoffset:-44}}
+.blink{animation:blink 1.25s steps(1,end) infinite}
+.float{animation:float 4s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.orbit{animation:rotate 18s linear infinite}
+.spin{animation:rotate 6s linear infinite}
+.stream{animation:drift 2.8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="frame"><rect x="0" y="0" width="480" height="196" rx="16" fill="#0d121a" /></clipPath><linearGradient id="wash" x2="1" y2="0"><stop stop-color="#101620"/><stop offset="1" stop-color="#102d2e"/></linearGradient><linearGradient id="scan" x2="0" y2="1"><stop stop-color="#357379"/><stop offset="1" stop-color="#79f9ce"/></linearGradient></defs>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="480" height="196" rx="0" fill="url(#wash)" /><text x="22" y="39" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="16" text-anchor="start" fill="#77efbf" >2ND / COSMOHACK 2026</text>
+<text x="21" y="91" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="40" text-anchor="start" fill="#f5f7fa" >Littora</text>
+<text x="22" y="126" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="400" font-size="20" text-anchor="start" fill="#edeff5" >Marine litter detection</text>
+<text x="22" y="168" font-family="Menlo,Consolas,'Liberation Mono',monospace" font-weight="700" font-size="17" text-anchor="start" fill="#77efbf" >F1 0.91 · 72h drift</text>
+<g transform="translate(325 29) scale(.94)" ><circle cx="13" cy="19" r="1.7" fill="#77efbf" class="pulse"/><circle cx="84" cy="30" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="18" cy="63" r="0.9" fill="#77efbf" class="pulse"/><circle cx="89" cy="118" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="23" cy="58" r="1.7" fill="#77efbf" class="pulse"/><circle cx="94" cy="20" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="28" cy="4" r="0.9" fill="#77efbf" class="pulse"/><circle cx="99" cy="10" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="33" cy="38" r="1.7" fill="#77efbf" class="pulse"/><circle cx="104" cy="88" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="38" cy="23" r="0.9" fill="#77efbf" class="pulse"/><circle cx="109" cy="117" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="43" cy="96" r="1.7" fill="#77efbf" class="pulse"/><circle cx="114" cy="97" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="48" cy="120" r="0.9" fill="#77efbf" class="pulse"/><circle cx="119" cy="28" r="0.9" fill="#77efbf" opacity=".45"/><circle cx="53" cy="95" r="1.7" fill="#77efbf" class="pulse"/><circle cx="124" cy="47" r="0.9" fill="#77efbf" opacity=".45"/><path d="M78 61L23 115L101 127Z" fill="url(#scan)" /><path d="M0 97 q12 -9 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#2e6871" stroke-width="3" /><path d="M0 109 q12 -9 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#3d9392" stroke-width="3" /><path d="M0 121 q12 -9 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#4dbaad" stroke-width="3" /><path d="M0 133 q12 -9 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#77efbf" stroke-width="3" /><g transform="translate(79 48) rotate(19)" ><g class="float"><rect x="-42" y="-2" width="84" height="4" rx="0" fill="#f5f7fa" /><g transform="translate(-39 0)" ><rect x="-21" y="-10" width="42" height="20" rx="2" fill="#2e678e" stroke="#93e5ff" stroke-width="1.5"/><path d="M-11 -10v20M0 -10v20M11 -10v20M-21 0h42" fill="none" stroke="#7bbddc" stroke-width="1" /></g>
+<g transform="translate(39 0)" ><rect x="-21" y="-10" width="42" height="20" rx="2" fill="#2e678e" stroke="#93e5ff" stroke-width="1.5"/><path d="M-11 -10v20M0 -10v20M11 -10v20M-21 0h42" fill="none" stroke="#7bbddc" stroke-width="1" /></g>
+<rect x="-13" y="-16" width="26" height="32" rx="4" fill="#ffbc77" /><rect x="-13" y="-10" width="26" height="10" rx="0" fill="#ffe0a9" /><path d="M-11 19h22l-6 7H-5Z" fill="#f5f7fa" /><rect x="-2" y="26" width="4" height="6" rx="0" fill="#77ccff" /></g></g>
+<circle cx="51" cy="109" r="4" fill="#ffbc77" /><circle cx="51" cy="109" r="11" fill="none" class="pulse" stroke="#ffc37b" stroke-width="2"/></g>
+</g>
+<rect x="0.75" y="0.75" width="478.5" height="194.5" rx="15.5" fill="none" stroke="#8a9bb5" stroke-opacity=".25" stroke-width="1.5"/>
 </svg>

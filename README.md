@@ -1,160 +1,89 @@
-<!--
-BITS OF DANYA — PROFILE README
-Facts only: every number below comes from the linked repos, their reports, or my CV.
--->
+<img src="./assets/hero.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · TrustDesk, ex-RUTUBE · Captain of 5bit">
 
-<div align="center">
+<p align="center">
+  <b>Open to project work &amp; part-time roles</b> &nbsp; · &nbsp;
+  <a href="https://t.me/bits_of_danya">Telegram</a> &nbsp; / &nbsp;
+  <a href="mailto:bitsofdanya@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/daniil-chepko/">LinkedIn</a>
+</p>
 
-<img src="./assets/hero.svg" width="100%" alt="Daniil Chepko — ML Engineer, Software Engineer, Tech Lead"/>
+At **RUTUBE**, I worked on video tagging and recommendations. Combining text and video cut manual labelling in half. Now I build **TrustDesk**, where you can ask a question about a contract and jump to the relevant clause.
 
-<br/>
+I also co-founded **Cadio** to help people find teammates for a workout, and I lead backend development for **PolyK**, a student app at my university.
 
-<a href="mailto:bitsofdanya@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://t.me/bits_of_danya"><b>Telegram</b></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/daniil-chepko"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="https://cadio.ru"><b>cadio.ru</b></a>
+### Projects I built with 5bit
 
-<sub>Saint Petersburg, Russia</sub>
-
-</div>
-
-<br/>
-
-I build ML systems end to end: **the model, the service around it and the interface people use.** **2.5+ years in production**, including two years of ML at **[RUTUBE](https://rutube.ru)**, now LLM contract review at TrustDesk and two products where I'm the tech lead. In my spare time I captain the hackathon team **5bit**.
-
-<br/>
-
-<img src="./assets/highlights.svg" width="100%" alt="2.5+ years in production, 2 at RUTUBE · 3rd place, Leaders of Digital Transformation 2026 · 2nd place, CosmoHack 2026 final · 313.5M sensor events · F1 0.91 · 1,290 RPS at p95 23 ms"/>
-
-## ⚡ What I do
-
-| | |
-|---|---|
-| 🧠 **Machine learning** | NLP and text classification, computer vision on video and satellite imagery, ranking and recommendations, time-series forecasting, calibration and evaluation |
-| 🤖 **LLM systems** | RAG, agents on LangGraph and MCP, structured output, self-repairing code generation, self-hosted models on vLLM / Ollama, eval sets |
-| ⚙️ **Backend** | Go and Python services, gRPC + protobuf contracts, PostgreSQL / PostGIS, Redis, Kafka, WebSocket, load testing |
-| 🔐 **Security** | OAuth 2.0 / OIDC with PKCE, JWT with refresh-token rotation, TOTP MFA, argon2id, RBAC and audit logs, upload scanning, encrypted backups, govulncheck in CI |
-| 🖥️ **Product** | Next.js / React dashboards and web apps, Flutter mobile apps, maps with MapLibre and deck.gl |
-| 🚀 **Delivery** | Docker, Kubernetes, MLflow, Airflow, CI/CD on GitHub Actions and GitLab CI, Prometheus + Grafana |
-| 📐 **Maths** | convex and linear optimisation, Monte-Carlo simulation, statistics and A/B tests |
+<p align="center">
+  <a href="https://github.com/BitsOfDanya/Vena"><img src="./assets/card-vena.svg" width="49%" alt="Vena · forecasting tunnel incidents from 313.5M events · 3rd in the 2026 Moscow Leaders of Digital Transformation final"></a>
+  <a href="https://github.com/BitsOfDanya/Littora"><img src="./assets/card-littora.svg" width="49%" alt="Littora · marine litter detection and drift forecasting · F1 0.91 · 2nd in the CosmoHack 2026 final"></a>
+  <br>
+  <a href="https://github.com/BitsOfDanya/KROMA"><img src="./assets/card-kroma.svg" width="49%" alt="KROMA · wildfire mapping and patrol planning · active-fire F1 0.96"></a>
+  <a href="https://github.com/BitsOfDanya/NORD-48"><img src="./assets/card-nord48.svg" width="49%" alt="NORD-48 · tested every pair of satellite failures in a 48-satellite network"></a>
+</p>
 
 <details>
-<summary><b>Full stack list</b></summary>
-<br/>
+<summary><b>Production work</b> · video ML, contract review, web &amp; mobile</summary>
 
-**ML / DL:** Python, PyTorch, Hugging Face Transformers, scikit-learn, CatBoost, LightGBM, XGBoost, ONNX Runtime, YOLOv8 / YOLO11, U-Net, DeepLab, MMAction2, ECAPA-TDNN, FAISS, SHAP<br/>
-**LLM:** vLLM, Ollama, LangGraph, MCP, OpenAI-compatible APIs, YandexGPT, BM25, bge-m3<br/>
-**Backend:** Go (Gin, chi, pgx, sqlc), FastAPI, Django, gRPC, buf, PostgreSQL / PostGIS, Redis, Kafka, DuckDB<br/>
-**Frontend & mobile:** TypeScript, React, Next.js, TanStack Query, Tailwind, MapLibre, deck.gl, three.js, Flutter<br/>
-**Infra:** Docker, Kubernetes, MLflow, Airflow, GitHub Actions, GitLab CI, Caddy, Prometheus, Grafana, k6<br/>
-**Data & maths:** SQL, pandas, Polars, NumPy, SciPy, HiGHS, Monte Carlo
+- **RUTUBE** · ML engineer, 2023–25. My first-level video classifier reached **0.885 accuracy** against a 0.72 baseline. For a separate IAB taxonomy with 30 categories, fine-tuning RuBERT improved accuracy from 0.55 to 0.68. I also worked on YOLO and MMAction2 tagging and features for recommendations.
+- **TrustDesk** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
+- **Cadio** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
+- **PolyK** · I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
 
 </details>
 
-## 🛰️ Featured projects
-
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/BitsOfDanya/Vena"><img src="./assets/card-vena.svg" width="100%" alt="Vena"/></a></td>
-<td width="50%"><a href="https://github.com/BitsOfDanya/Littora"><img src="./assets/card-littora.svg" width="100%" alt="Littora"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/BitsOfDanya/KROMA"><img src="./assets/card-kroma.svg" width="100%" alt="KROMA"/></a></td>
-<td width="50%"><a href="https://github.com/BitsOfDanya/NORD-48"><img src="./assets/card-nord48.svg" width="100%" alt="NORD-48"/></a></td>
-</tr>
-</table>
-
-**Vena.** The case came from Moscow's utility-tunnel operator. The system forecasts pump, ventilation, power and flooding incidents and builds a morning inspection list. A streaming replay of 64k events confirmed the timing: median 24 s and p95 48 s from an event to an updated forecast, against a 300 s requirement. It has 435 tests across the backend, frontend and ML.
-
-**Littora.** The detector exported to ONNX gives a calibrated probability. On known clean Black Sea background it made 1 false positive in 489k pixels. Litter density comes with an 80% conformal interval. The drift forecast has a calibrated 90% cloud that contains 90–100% of real positions.
-
-**KROMA.** It segments active fire on VIIRS and estimates burn severity on Sentinel-2 with a U-Net ensemble. Its patrol module splits flight hours across districts with 7 solvers I wrote from scratch. The public score went from 0.553 to 0.818 over six versions.
-
-## 💼 Work
-
-> Production and client code is private. Walkthroughs on request.
-
-**RUTUBE** · *ML Engineer, full-time, 2023–2025*: video understanding for one of Russia's largest video platforms.
-- Hierarchical video classifier: **0.885 accuracy, 0.858 macro-F1**, against 0.72 for the XGBoost baseline.
-- IAB taxonomy classifier on a fine-tuned RuBERT: accuracy up from **0.55 to 0.68**.
-- Multimodal tagging with YOLOv8 + MMAction2: **up to +30%** quality on new videos, **half** the manual labelling.
-
-**TrustDesk (Otmera)** · *ML & full-stack engineer, 2026–now*: LLM contract review for B2B.
-- gRPC ML service: PDF / DOCX parsing, clause chunking, fact extraction, **16 risk rules**, BM25 retrieval, LLM on vLLM.
-- First run on 15 real public-procurement contracts: **14 of 15 parsed, 791k characters in 2.4 s** before the LLM, 182 facts extracted, **61 tests**.
-- Eval protocol for 100 labelled contracts, sized with Wilson intervals. Targets: extraction F1 ≥ 0.85, critical-risk recall ≥ 0.90.
-
-**[Cadio](https://cadio.ru)** · *co-founder & tech lead*: a platform for sports communities.
-- Go modular monolith (OpenAPI-first, PostGIS), a Next.js web app and a Flutter app, and our own APNs / FCM / RuStore push clients.
-- Team of **8** with 2 engineers. **5 partner clubs**, closed beta with **100 users**.
-
-**PolyK** · *backend lead*: student super-app for SPbPU.
-- Team of about **10**. Go, PostgreSQL, Redis, WebSocket. Pilot with **80 students**.
-- A k6 load test went from **739 RPS at p95 222 ms to 1,290 RPS at p95 23 ms** after optimisation.
-
-**Client projects**
-- Cattle-farm video analytics: YOLO11 teacher → student with tracking, **3–5 ms per frame**, designed for about 47 cameras.
-- AI risk radar on MOEX data: in a 2020–2026 backtest, max drawdown **−18.1% vs −32.8%** for the market.
-
-## 🔬 Research
-
-- **Kadrograf (HireMap)**: decision support for IT hiring, a university R&D project. I'm first author of the papers for SPbPU Science Week 2026 and InnoTech 2026.
-  - Query parsing was correct in **401 of 412 fields**.
-  - A Monte-Carlo time-to-hire model with **4,000 runs** stays within **0.29 pp** of the exact solution.
-  - **1,915 vacancies** and 108 scenarios.
-  - Stack: React 19, Go + PostgreSQL + SSE, Python gRPC service.
-- **Wildfire patrol optimisation**: coursework that continues KROMA. It splits 40 flight hours a day across 77 districts using 564k VIIRS hotspots.
-  - 7 methods in NumPy (simplex, gradient projection with Barzilai–Borwein steps, KKT in O(n log n), DP, a Newton projection scheme), checked against SciPy / HiGHS to **1e-15**.
-  - The optimal plan catches **26.4%** of new fires vs **6.9%** for a uniform plan.
-- **Blood-glucose regulation model**: nonlinear ODEs, stability analysis, Monte-Carlo sensitivity.
-
-## 🏆 Hackathons
-
-| Event | Result | Project · key numbers |
-|---|---|---|
-| **Leaders of Digital Transformation 2026** (Moscow) | 🥉 3rd place, final | Vena · 313.5M events, 24 s median latency |
-| **CosmoHack 2026** | 🥈 2nd place, final | Littora · F1 0.91, 0.08 s per tile on CPU |
-| CosmoHack 2026, qualifiers | qualified for the final | KROMA · F1 0.881 → 0.960; NORD-48 · N-1 / N-2 passed |
-| True Tech Hack 2026 | — | LocalScript · local-LLM Lua generation: 10 / 10 tasks, 5 / 5 repairs |
-| Tutu MCP case | — | TuTuMCP · LangGraph travel agent, 5 services, 154 tests |
-| Avito ranking competition 2026 | top-20 teams | LightGBM lambdarank + listwise transformer, NDCG 0.390 |
-| Digital Breakthrough: AI Season 2023–2024 | 🏅 national winner, 3× regional winner | flood segmentation on satellite imagery (score 0.93), video object detection, speech recognition |
-| Leaders of Digital Transformation 2023 | finalist, 5th, team lead | travel-package recommender |
-
 <details>
-<summary><b>More: 2023 awards and other hackathons</b></summary>
-<br/>
+<summary><b>Client projects</b> · video analytics, data tools &amp; apps</summary>
 
-**2023**
-- National Technology Olympiad: prize-winner.
-- All-Russian Engineering Challenge and the Kurchatov Tournament: winner.
-- Antihackathon: 1st place.
-- RLT.Hack: 3rd place.
-- SechenovTech accelerator (Sechenov University): finalist; SmartBlood Test won a grant and press coverage.
-- Neva CTF.
+- **Farm cameras** · Cattle counting, feed deliveries and Telegram alerts using YOLO11, tracking and RTSP. I surveyed 17 cameras and designed the system for about 47.
+- **Marketplace research** · Built a Wildberries review pipeline that turns complaints into product recommendations. The pilot covered four listings with 19,231 reviews, including a 520-review sample for LLM analysis.
+- **Market risk** · Built an eight-screen dashboard with news by ticker, a risk index and a forecast log. The 2020–26 backtest showed a maximum drawdown of 18.1% versus 32.8% for the market.
+- **Kareta** · Delivered a Flutter app with Firebase and a Flask backend for a gaming platform. Earlier work included Telegram bots, websites and a sneaker resale app.
 
-**Also competed, as captain of 5bit:**
-- Alfa Hack 2025: LLM business assistant.
-- Kryptonite datathon 2026: speaker search across 11,053 voices.
-- Rosatom case 2024: 1,000 synthetic marking images for YOLO.
-- IT_one Cup 2025: antifraud service.
-- VK RecSys Challenge 2025.
-- Sovcombank Team Challenge 2024.
-- ProfBuh Hack.
-- GO.ALGO.
+Client code stays private. [Ask me for a walkthrough](https://t.me/bits_of_danya).
 
 </details>
 
-## 🤝 Community
+<details>
+<summary><b>Competitions &amp; mentoring</b> · 25+ events, 15+ prizes</summary>
 
-- **AI Challenge 2026** (Sber & AI Alliance Russia, Jun–Nov 2026): track mentor for the student track, 3 ML cases.
-- **Digital Breakthrough 2024**: technical expert for RUTUBE's case on generating video descriptions.
-- Attended HighLoad++ 2024.
+I captain **5bit**. Two projects I led in 2026 took us from underground tunnels to satellite imagery.
 
-<br/>
+- **3rd, Leaders of Digital Transformation, Moscow** · I worked on ML and backend for Vena. We forecast incidents 6–72 hours ahead across 78 sites. Median time from a sensor event to a fresh forecast was **24 seconds**.
+- **2nd, CosmoHack** · For Littora I worked on ML and the full stack. We detected floating debris on Sentinel-2 imagery in **80 ms per tile on CPU** and forecast its drift for 72 hours.
+- **Digital Breakthrough** · National winner and three regional wins. I also served as a technical expert on RUTUBE’s video description challenge in 2024.
+- **AI Challenge 2026** · Mentored the student track across three ML cases.
+- **More builds** · TuTuMCP, a travel agent with LangGraph and five Python services. LocalScript, a local LLM that tests and repairs Lua code. Top 20 in Avito’s 2026 ranking competition.
 
-<div align="center">
-<img src="./assets/footer-signal.svg" width="100%" alt="research → architecture → engineering → integration → ship"/>
+Earlier highlights include the National Technology Olympiad, a Kurchatov Tournament win, 3rd at RLT.Hack and a grant for SmartBlood Test.
 
-<sub>Have a hard ML or product problem? Write to <a href="https://t.me/bits_of_danya">@bits_of_danya</a>.</sub>
-</div>
+</details>
+
+<details>
+<summary><b>Research &amp; tools</b> · optimisation, ML systems and engineering</summary>
+
+I'm studying Information Systems and Technologies at **Peter the Great St. Petersburg Polytechnic University** (2024–28). Before that I spent two years learning Python backend development at Yandex Lyceum.
+
+- **Wildfire patrols** · How should 77 districts share 40 flight hours? I implemented seven solvers in NumPy. On historical data, the optimised KROMA plan found **26.4%** of new fires versus **6.9%** with an even split.
+- **HireMap** · First author on research into hiring decisions. Our parser got 401 of 412 fields right. I modelled time to hire with 4,000 Monte Carlo runs and checked generated text against the computed numbers.
+- **Glucose regulation** · Modelled a nonlinear system of differential equations and studied its stability and sensitivity.
+
+**ML** · PyTorch, Transformers, CatBoost, LightGBM, ONNX, YOLO, U-Net, ranking, RAG, MCP, LangGraph, vLLM, Ollama and LLM evaluation.<br>
+**Services** · Go, Python, FastAPI, gRPC, WebSocket, PostgreSQL, PostGIS, Redis, Kafka, OAuth and OIDC.<br>
+**Clients** · TypeScript, React, Next.js and Flutter.<br>
+**Operations** · Docker, Kubernetes, MLflow, Airflow, GitHub Actions, GitLab CI, Prometheus and Grafana.
+
+Russian · English B2 · German A2. Away from the keyboard, I play football and train at the gym.
+
+</details>
+
+<br>
+
+<img src="./assets/on-repeat.svg" width="100%" alt="On repeat · flow in a hurricane (GTA VI) by VIZIOFF · animated vinyl">
+
+<details>
+<summary>One more animation · my contribution graph</summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake.svg" width="100%" alt="Snake passing through my GitHub contributions">
+</picture>
+</details>
