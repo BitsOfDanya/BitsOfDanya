@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://t.me/bits_of_danya"><img width="145" src="./assets/link-telegram.svg" alt="Telegram"></a>&nbsp;<a href="https://www.linkedin.com/in/daniil-chepko/"><img width="145" src="./assets/link-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://gitlab.com/bitsofdanya"><img width="145" src="./assets/link-gitlab.svg" alt="GitLab"></a>&nbsp;<a href="mailto:bitsofdanya@gmail.com"><img width="145" src="./assets/link-email.svg" alt="Email"></a>
+  <a href="https://t.me/bits_of_danya"><img width="126" src="./assets/link-telegram.svg" alt="Telegram"></a>&nbsp;<a href="https://www.linkedin.com/in/daniil-chepko/"><img width="126" src="./assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/bitsofdanya"><img width="126" src="./assets/link-gitlab.svg" alt="GitLab"></a>&nbsp;<a href="https://x.com/bitsofdanya"><img width="126" src="./assets/link-x.svg" alt="Follow @bitsofdanya on X"></a>&nbsp;<a href="mailto:bitsofdanya@gmail.com"><img width="126" src="./assets/link-email.svg" alt="Email"></a>
 </p>
 
 For two years at **RUTUBE**, I built models that classified and tagged videos and helped power recommendations. Combining text analysis with object and action recognition cut manual labelling in half.

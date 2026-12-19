@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210" height="58" viewBox="0 0 210 58" role="img">
+<title>Follow</title>
+<defs><style>
+@keyframes blink{0%,46%{opacity:1}50%,97%{opacity:0}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes float{50%{transform:translateY(-5px)}}
+@keyframes rotate{to{transform:rotate(360deg)}}
+@keyframes sound{0%,100%{transform:scaleY(.4)}32%{transform:scaleY(.96)}72%{transform:scaleY(.65)}}
+@keyframes drift{to{stroke-dashoffset:-44}}
+.blink{animation:blink 1.25s steps(1,end) infinite}
+.float{animation:float 4s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.orbit{animation:rotate 18s linear infinite}
+.spin{animation:rotate 6s linear infinite}
+.stream{animation:drift 2.8s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><clipPath id="frame"><rect x="0" y="0" width="210" height="58" rx="16" fill="#0d121a" /></clipPath></defs>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="210" height="58" rx="0" fill="#141c28" /><g transform="translate(15 13)" ><path d="M1 2H10L18 13L27 2H31L20 15L32 31H23L14 19L4 31H0L12 17Z M7 5L25 28H26L9 5Z" fill="#f5f7fa" /></g>
+<text x="58" y="37" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#f5f7fa" >Follow</text>
+<path d="M176 36l15-15m-12 0h12v12" fill="none" stroke="#f5f7fa" stroke-width="2.4" /></g>
+<rect x="0.75" y="0.75" width="208.5" height="56.5" rx="15.5" fill="none" stroke="#8a9bb5" stroke-opacity=".25" stroke-width="1.5"/>
+</svg>

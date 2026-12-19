@@ -1,4 +1,4 @@
-[← Daniil Chepko](https://github.com/BitsOfDanya) · [Telegram](https://t.me/bits_of_danya) · [LinkedIn](https://www.linkedin.com/in/daniil-chepko/)
+[← Daniil Chepko](https://github.com/BitsOfDanya) · [Telegram](https://t.me/bits_of_danya) · [LinkedIn](https://www.linkedin.com/in/daniil-chepko/) · [X](https://x.com/bitsofdanya)
 
 # Hackathon notebook
 

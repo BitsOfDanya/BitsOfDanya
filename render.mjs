@@ -218,3 +218,4 @@ contact('telegram','Telegram',sky,path('M1 16L31 3L25 30L15 22L10 26L11 19L25 9L
 contact('linkedin','LinkedIn','#9bbdff',rect(1,1,30,30,'#9bbdff',4)+label(5,25,24,'in',ink,700,sans));
 contact('email','Email',mint,rect(1,5,30,22,mint,4)+path('M2 7L16 18L30 7',ink,2.3));
 contact('gitlab','GitLab',gold,path('M0 16L5 2L10 13H22L27 2L32 16L16 30Z','#ff9560')+path('M10 13H22L16 30Z','#fc6441'));
+contact('x','Follow',light,path('M1 2H10L18 13L27 2H31L20 15L32 31H23L14 19L4 31H0L12 17Z M7 5L25 28H26L9 5Z',light));
