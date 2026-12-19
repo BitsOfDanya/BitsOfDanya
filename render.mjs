@@ -185,3 +185,31 @@ const miniSleeve=rect(0,0,600,210,'url(#sky)')+
 save('record-small',600,210,'VIZIOFF · flow in a hurricane (GTA VI)',miniSleeve,
  grad('sky','#37255f','#ff7b83')+grad('disc','#ffda82','#fb5ba1')+grad('sun','#fff4af','#fd528c')+
  '<linearGradient id="shade"><stop stop-color="#141121"/><stop offset=".61" stop-color="#1c122b"/><stop offset=".94" stop-color="#22162e" stop-opacity="0"/></linearGradient>');
+
+// Two more competition entries, linked to short write-ups.
+const rail=stars(sky)+dot(106,31,19,'#f2ba8e')+
+ path('M0 83L33 34L59 64L85 42L136 90V110H0Z','#22445c')+
+ path('M0 107H139M0 114H139','#808ea8',2)+
+ path('M0 124H140M0 130H140','#528ac3',2,'class="stream" stroke-dasharray="7 15"')+
+ group('translate(1 44)',rect(4,21,63,36,'#6c9deb',4)+path('M69 21H100Q112 21 131 49Q137 57 125 57H69Z','#cceeff')+
+ path('M87 25H102Q109 25 119 39H87Z','#28517a')+rect(4,46,124,5,'#ff886d')+
+ many(4,i=>rect(11+i*14,27,10,12,'#19304c',2))+
+ many(4,i=>dot(16+i*30,57,5,'#0d121a','stroke="#7991ab" stroke-width="2"'))+
+ dot(128,49,3,'#fff3c1','class="pulse"'));
+const audio=stars(lilac)+path('M9 83V63a60 60 0 0 1 120 0V83',lilac,6)+
+ rect(1,66,21,47,'#b599ff',8)+rect(116,66,21,47,'#b599ff',8)+
+ many(13,i=>{const h=[10,24,43,24,14,35,69,29,11,26,44,21,8][i];
+ return rect(30+i*6,82-h/2,4,h,i===6?'#ffbeac':'#87e5e1',2,
+ `style="transform-origin:0 82px;animation:sound ${.8+(i%5)*.16}s ease-in-out -${i*.19}s infinite"`);})+
+ path('M126 113Q126 131 107 131H86',lilac,3)+rect(70,126,23,9,lilac,4);
+card('tutu','TuTuMCP','Group travel planner','5 services · 154 tests','TUTU / AI AGENTS',sky,'#142843',rail);
+card('voices','Voice search','Speaker retrieval','11,053 voices','KRYPTONITE DATATHON',lilac,'#2b1e46',audio);
+function contact(id,name,color,icon){
+ const body=rect(0,0,210,58,'#141c28')+group('translate(15 13)',icon)+label(58,37,23,name,color,700,sans)+
+ path('M176 36l15-15m-12 0h12v12',color,2.4);
+ save('link-'+id,210,58,name,body);
+}
+contact('telegram','Telegram',sky,path('M1 16L31 3L25 30L15 22L10 26L11 19L25 9L8 17Z',sky));
+contact('linkedin','LinkedIn','#9bbdff',rect(1,1,30,30,'#9bbdff',4)+label(5,25,24,'in',ink,700,sans));
+contact('email','Email',mint,rect(1,5,30,22,mint,4)+path('M2 7L16 18L30 7',ink,2.3));
+contact('gitlab','GitLab',gold,path('M0 16L5 2L10 13H22L27 2L32 16L16 30Z','#ff9560')+path('M10 13H22L16 30Z','#fc6441'));

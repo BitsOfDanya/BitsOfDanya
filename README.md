@@ -4,15 +4,17 @@
 </picture>
 
 <p align="center">
-  <b>Open to project work &amp; part-time roles</b> &nbsp; · &nbsp;
-  <a href="https://t.me/bits_of_danya">Telegram</a> &nbsp; / &nbsp;
-  <a href="mailto:bitsofdanya@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/daniil-chepko/">LinkedIn</a>
+  <a href="https://t.me/bits_of_danya"><img width="141" src="./assets/link-telegram.svg" alt="Telegram"></a>
+  <a href="https://www.linkedin.com/in/daniil-chepko/"><img width="141" src="./assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://gitlab.com/bitsofdanya"><img width="141" src="./assets/link-gitlab.svg" alt="GitLab"></a>
+  <a href="mailto:bitsofdanya@gmail.com"><img width="141" src="./assets/link-email.svg" alt="Email"></a>
 </p>
 
 I spent two years at **RUTUBE** working on video tagging and recommendations. Combining text and video cut manual labelling in half.
 
-I co-founded **[Cadio.](https://github.com/Cadio-Team)** to help people find training partners. I also lead backend development for **PolyK**, build contract review tools with **berestor** and take on ML and full-stack projects.
+I co-founded **[Cadio.](https://github.com/Cadio-Team)**, lead **PolyK** and build contract review tools at **berestor**. My current client project is a market risk dashboard for a private investor.
+
+**Open to ML and full-stack projects or part-time work.**
 
 ### Hackathons with 5bit
 
@@ -22,7 +24,13 @@ I co-founded **[Cadio.](https://github.com/Cadio-Team)** to help people find tra
   <br>
   <a href="https://github.com/BitsOfDanya/KROMA"><img src="./assets/kroma.svg" width="405" alt="KROMA · wildfire mapping and patrol planning · active-fire F1 0.96"></a>
   <a href="https://github.com/BitsOfDanya/NORD-48"><img src="./assets/nord48.svg" width="405" alt="NORD-48 · tested every pair of satellite failures in a 48-satellite network"></a>
+  <br>
+  <a href="https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#tutumcp"><img src="./assets/tutu.svg" width="405" alt="TuTuMCP · how our travel agent balances group preferences"></a>
+  <a href="https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#voice-search"><img src="./assets/voices.svg" width="405" alt="Voice search · how we ranked recordings across 11,053 voices"></a>
 </p>
+
+[More hackathon stories · Avito, Alfa Hack, IT_ONE, VK and more →](https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#more-experiments)
+
 
 <details>
 <summary><b>Product work</b> · ML, web &amp; mobile</summary>
@@ -30,16 +38,16 @@ I co-founded **[Cadio.](https://github.com/Cadio-Team)** to help people find tra
 - **RUTUBE** · ML engineer, 2023–25. My first-level video classifier reached **0.885 accuracy** against a 0.72 baseline. For a separate IAB taxonomy with 30 categories, fine-tuning RuBERT improved accuracy from 0.55 to 0.68. I also worked on YOLO and MMAction2 tagging and features for recommendations.
 - **berestor** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
 - **[Cadio.](https://github.com/Cadio-Team)** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
-- **PolyK** · I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
+- **PolyK** · I lead the project and coordinate a team of about ten. I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
 
 </details>
 
 <details>
-<summary><b>Client projects</b> · cameras, data &amp; apps</summary>
+<summary><b>Client projects</b> · markets, video &amp; apps</summary>
 
 - **Farm cameras** · Cattle counting, feed deliveries and Telegram alerts using YOLO11, tracking and RTSP. I surveyed 17 cameras and designed the system for about 47.
 - **Marketplace research** · Built a Wildberries review pipeline that turns complaints into product recommendations. The pilot covered four listings with 19,231 reviews, including a 520-review sample for LLM analysis.
-- **Market risk** · Built an eight-screen dashboard with news by ticker, a risk index and a forecast log. The 2020–26 backtest showed a maximum drawdown of 18.1% versus 32.8% for the market.
+- **Market risk** · I’m building a dashboard for a private investor to track news by ticker, monitor risk and compare forecasts with outcomes.
 - **Kareta** · Delivered a Flutter app with Firebase and a Flask backend for a gaming platform. Earlier work included Telegram bots, websites and a sneaker resale app.
 
 Client code stays private. [Ask me for a walkthrough](https://t.me/bits_of_danya).
@@ -55,7 +63,7 @@ I captain **5bit** and have taken part in 25+ hackathons and olympiads.
 - **2nd, CosmoHack** · For Littora I worked on ML and the full stack. We detected floating debris on Sentinel-2 imagery in **80 ms per tile on CPU** and forecast its drift for 72 hours.
 - **Digital Breakthrough** · National winner and three regional wins. I also served as a technical expert on RUTUBE’s video description challenge in 2024.
 - **AI Challenge 2026** · Mentored the student track across three ML cases.
-- **More builds** · TuTuMCP, a travel agent with LangGraph and five Python services. LocalScript, a local LLM that tests and repairs Lua code. Top 20 in Avito’s 2026 ranking competition.
+- **True Tech Hack** · LocalScript used a local LLM to generate Lua, check it with luac and repair failing code.
 
 I also built **Dozhim**, a chat assistant that turns text, voice notes and photos into orders and payment requests via YooKassa MCP.
 
@@ -90,10 +98,6 @@ I make games and music apps. **Wave by Narrowbird** is my Flutter player for loc
   <img src="./assets/on-repeat.svg" width="100%" alt="On repeat · flow in a hurricane (GTA VI) by VIZIOFF · animated vinyl">
 </picture>
 
-<details>
-<summary>Contribution snake</summary>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/github-contribution-grid-snake.svg" width="100%" alt="Snake passing through my GitHub contributions">
-</picture>
-</details>
+### GitHub contributions
+
+<a href="https://github.com/BitsOfDanya?tab=overview#year-list-container"><img src="https://raw.githubusercontent.com/BitsOfDanya/BitsOfDanya/gh-pages/activity.svg" width="100%" alt="Daily GitHub activity · contributions over the past year, active days and contributions over the past 30 days · animated snake"></a>
