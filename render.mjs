@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 const folder = fileURLToPath(new URL('./assets/', import.meta.url));
 const portrait = process.argv[2] ? readFileSync(process.argv[2]).toString('base64')
-  : readFileSync(folder+'whoami.svg','utf8').match(/base64,([^"]+)/)[1];
+  : readFileSync(folder+'profile-en.svg','utf8').match(/base64,([^"]+)/)[1];
 const ink='#0d121a', light='#f5f7fa', dim='#a4b4c8', mint='#77efbf', gold='#ffbc77', sky='#77ccff';
 const mono="Menlo,Consolas,'Liberation Mono',monospace";
 const sans="Helvetica Neue,Helvetica,Arial,sans-serif";
@@ -66,21 +66,38 @@ const monkey=pixel(shades,{o:'#060910',a:'#f6a25f',b:'#ab582e',c:'#f3c891',w:'#a
 const cup=path('M-3 12h5v1h-5z M-2 13h3v5h-3z M0 9h1v3H0z',light)+rect(-2,14,3,3,'#cc8e57');
 const laptop=path('M6 12h15l-2 7H6z','#485571')+rect(3,19,17,1,'#97abc4')+rect(12,15,2,2,mint);
 const corners='M25 88v-22h22 M241 88v-22h-22 M25 306v22h22 M241 306v22h-22';
+const rows=[
+ ['focus','Data science · Analytics · Data engineering'],
+ ['build','ML services · Web &amp; mobile apps'],
+ ['prev','RUTUBE · 2 years in video ML'],
+ ['home','Saint Petersburg · English / Russian'],
+];
 const hero=rect(0,0,960,358,ink)+rect(0,0,960,42,'#1a2230')+
  [gold,'#fa8590',mint].map((c,i)=>dot(26+i*20,21,5.5,c)).join('')+
  label(480,27,16,'danya@spb  ~  whoami',dim,400,mono,'middle')+
  dot(925,21,5,mint,'class="pulse"')+
  `<image x="33" y="74" width="200" height="246" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/jpeg;base64,${portrait}"/>`+
  path(corners,mint,2)+
- label(275,116,52,'Daniil Chepko',light,700,sans,'start','letter-spacing="-1.6"')+
- label(277,154,24,'ML Engineer',mint,700,mono)+label(453,154,22,'/  Python + Go',dim)+
+ label(275,116,51,'Daniil Chepko',light,700,sans,'start','letter-spacing="-1.5"')+
+ label(277,154,24,'ML Engineer',mint,700,mono)+label(458,154,21,'/  Python + Go',dim)+
  group('translate(837 72) scale(4.25)','<g class="float">'+monkey+cup+laptop+'</g>')+
  rect(278,180,650,1,'#2b3746')+
- [['apps','Cadio. · PolyK · berestor'],['prev','RUTUBE · 2 years in video ML'],['team','5bit · captain'],['home','Saint Petersburg, RU']].map(([k,v],i)=>
- label(278,214+i*34,19,k,gold)+label(363,214+i*34,19,v)).join('')+
- rect(602,300,10,19,mint,0,'class="blink"');
-save('whoami',960,358,'Daniil Chepko · ML Engineer · Saint Petersburg',hero);
-
+ rows.map(([k,v],i)=>label(278,214+i*34,19,k,gold)+label(370,214+i*34,19,v)).join('')+
+ rect(382+rows.at(-1)[1].length*11.45,300,10,19,mint,0,'class="blink"');
+save('profile-en',960,358,'Daniil Chepko · ML Engineer · Saint Petersburg',hero);
+const mini=rect(0,0,540,297,ink)+rect(0,0,540,39,'#1a2230')+
+ [gold,'#fa8590',mint].map((c,i)=>dot(22+i*18,20,5,c)).join('')+
+ label(272,26,18,'danya@spb  ~  whoami',dim,400,mono,'middle')+
+ `<image x="19" y="63" width="168" height="210" xlink:href="data:image/jpeg;base64,${portrait}"/>`+
+ label(207,93,35,'Daniil Chepko',light,700,sans,'start','letter-spacing="-1"')+
+ label(208,128,21,'ML Engineer',mint,700)+
+ label(208,158,18,'Data science · Analytics',light,400)+
+ label(208,187,18,'Data engineering',dim)+
+ label(208,222,19,'ex-RUTUBE',gold)+
+ label(208,258,18,'English / Russian',light)+
+ rect(401,243,9,17,mint,0,'class="blink"')+
+ group('translate(443 204) scale(3.1)','<g class="float">'+monkey+cup+laptop+'</g>');
+save('profile-mini-en',540,297,'Daniil Chepko · ML Engineer · ex-RUTUBE',mini);
 // Project illustrations are drawn in a 140 x 140 local coordinate system.
 const stars=(c)=>many(18,i=>dot((i*71+13)%137,(i**2*11+19)%137,i%4===0?1.7:.9,c,i%2?'opacity=".45"':'class="pulse"'));
 const pipe=(d,c)=>path(d,'#253943',13)+path(d,c,2.5,'stroke-dasharray="12 10" class="stream"');
@@ -162,19 +179,7 @@ save('on-repeat',960,196,'On repeat · flow in a hurricane (GTA VI) · VIZIOFF',
  grad('sky','#37255f','#ff7b83')+grad('disc','#ffda82','#fb5ba1')+grad('sun','#fff4af','#fd528c')+
  '<linearGradient id="shade"><stop stop-color="#141121"/><stop offset=".54" stop-color="#1c122b"/><stop offset=".79" stop-color="#22162e" stop-opacity="0"/></linearGradient>');
 
-// Compact artwork for narrow profile columns.
-const mini=rect(0,0,540,297,ink)+rect(0,0,540,39,'#1a2230')+
- [gold,'#fa8590',mint].map((c,i)=>dot(22+i*18,20,5,c)).join('')+
- label(272,26,18,'danya@spb  ~  whoami',dim,400,mono,'middle')+
- `<image x="19" y="63" width="168" height="210" xlink:href="data:image/jpeg;base64,${portrait}"/>`+
- label(207,96,36,'Daniil Chepko',light,700,sans,'start','letter-spacing="-1"')+
- label(208,135,22,'ML Engineer',mint,700)+
- label(208,169,19,'Python + Go',dim)+
- label(208,209,20,'ex-RUTUBE',gold)+
- label(208,251,20,'5bit · captain',light)+
- rect(384,234,10,18,mint,0,'class="blink"')+
- group('translate(437 141) scale(3.7)','<g class="float">'+monkey+cup+laptop+'</g>');
-save('portrait-small',540,297,'Daniil Chepko · ML Engineer · ex-RUTUBE',mini);
+// Compact record sleeve for narrow profile columns.
 const miniSleeve=rect(0,0,600,210,'url(#sky)')+
  group('translate(-225 15)',sun+city+water+palm(798,63,1,9))+
  rect(0,0,600,210,'url(#shade)')+

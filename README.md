@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 767px)" srcset="./assets/portrait-small.svg">
-  <img src="./assets/whoami.svg" width="100%" alt="Daniil Chepko · ML engineer in Saint Petersburg · Python and Go · Cadio. · PolyK · berestor · ex-RUTUBE · Captain of 5bit">
+  <source media="(max-width: 767px)" srcset="./assets/profile-mini-en.svg">
+  <img src="./assets/profile-en.svg" width="100%" alt="Daniil Chepko · ML Engineer · Data science, analytics and data engineering · Web and mobile apps · ex-RUTUBE · Saint Petersburg · English and Russian">
 </picture>
 
 <p align="center">
@@ -8,13 +8,41 @@
   <a href="https://gitlab.com/bitsofdanya"><img width="145" src="./assets/link-gitlab.svg" alt="GitLab"></a>&nbsp;<a href="mailto:bitsofdanya@gmail.com"><img width="145" src="./assets/link-email.svg" alt="Email"></a>
 </p>
 
-I spent two years at **RUTUBE** working on video tagging and recommendations. Combining text and video cut manual labelling in half.
+For two years at **RUTUBE**, I built models that classified and tagged videos and helped power recommendations. Combining text analysis with object and action recognition cut manual labelling in half.
 
-I co-founded **[Cadio.](https://github.com/Cadio-Team)**, lead **PolyK** and build contract review tools at **berestor**. My current client project is a market risk dashboard for a private investor.
+I build data pipelines, train models and deploy them behind APIs. Two projects I’m working on are a **market risk dashboard** for a private investor and an **LLM contract review tool** that cites the clauses behind each answer.
 
-**Open to ML and full-stack projects or part-time work.**
+<details>
+<summary><b>Applied ML</b> · video, recommendations and LLMs</summary>
+
+- **RUTUBE** · ML Engineer, 2023–2025. My video classifier reached **88.5% accuracy** at the top level of a three-level hierarchy, up from a 72% baseline. For IAB classification, I fine-tuned RuBERT on 48,000 texts and improved accuracy from 55% to 68%.
+- **Video tagging** · I combined text embeddings with YOLO detections and action recognition from MMAction2. Embeddings also let us add new topics without retraining the classifier.
+- **berestor** · I develop the contract review service, its gRPC interface and the web client. The service extracts facts, checks 16 risk rules and uses BM25 to retrieve clauses for the LLM. The first run parsed **14 of 15** procurement contracts and extracted 182 facts. The remaining scan needed OCR.
+
+</details>
+
+<details>
+<summary><b>Client work</b> · data pipelines, analytics, computer vision and mobile</summary>
+
+- **Market risk** · I combine market data with news by ticker, calculate a risk index and track how forecasts compare with outcomes.
+- **Kareta** · I delivered a Flutter app and Flask backend for a gaming platform. The app includes player profiles, chat and tournaments. I used Firebase for sign-in, data and push notifications.
+- **Farm analytics** · I surveyed 17 cameras and designed a video system for about 47. It uses YOLO11 on RTSP streams to count cattle, track feed deliveries and trigger Telegram alerts.
+- **Wildberries** · I built a Python pipeline to compare competing products. Four listings had 19,231 reviews in total. I sampled 520 for LLM analysis and turned recurring complaints into product recommendations in an HTML report.
+
+</details>
+
+<details>
+<summary><b>My apps</b> · sports, campus life and music</summary>
+
+- **[Cadio.](https://github.com/Cadio-Team)** · I co-founded a sports app that helps people find local clubs and training partners. I built the Go and PostGIS backend, Next.js web app and Flutter client. Five clubs and 100 users joined the closed beta.
+- **PolyK** · I lead a team of about ten building a campus app for timetables, study materials and peer mentoring. I wrote the Go backend and most of the React client. We piloted it with **80 students**. In a k6 load test, optimisation raised throughput from 739 to **1,290 requests/s** and cut p95 latency from 222 to **23 ms**.
+- **Wave by Narrowbird** · I wanted shuffle to be reversible. Even after a restart, switching it off restores the original queue.
+
+</details>
 
 ### Hackathons with 5bit
+
+I captain **5bit**. I’ve earned **15+ prizes** across **25+ hackathons and olympiads**.
 
 <p align="center">
   <a href="https://github.com/BitsOfDanya/Vena"><img src="./assets/vena.svg" width="405" alt="Vena · forecasting tunnel incidents from 313.5M events · 3rd in the 2026 Moscow Leaders of Digital Transformation final"></a>
@@ -27,43 +55,17 @@ I co-founded **[Cadio.](https://github.com/Cadio-Team)**, lead **PolyK** and bui
   <a href="https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#voice-search"><img src="./assets/voices.svg" width="405" alt="Voice search · how we ranked recordings across 11,053 voices"></a>
 </p>
 
-[Explore eight hackathon problems and solutions →](https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md#more-experiments)
-
-
-<details>
-<summary><b>Product work</b> · ML, web &amp; mobile</summary>
-
-- **RUTUBE** · ML engineer, 2023–25. My first-level video classifier reached **0.885 accuracy** against a 0.72 baseline. For a separate IAB taxonomy with 30 categories, fine-tuning RuBERT improved accuracy from 0.55 to 0.68. I also worked on YOLO and MMAction2 tagging and features for recommendations.
-- **berestor** · I own the ML service, gRPC contracts and frontend. The service extracts facts, checks 16 risk rules and retrieves clauses with BM25 for the LLM. On our first run it parsed **14 of 15** public procurement contracts and extracted 182 facts. The remaining scan needed OCR.
-- **[Cadio.](https://github.com/Cadio-Team)** · Co-founder and tech lead. I built the Go/PostGIS backend, Next.js web app and Flutter client. In closed beta with **100 users and 5 partner clubs**.
-- **PolyK** · I lead the project and coordinate a team of about ten. I wrote the Go backend and most of the React frontend. After optimisation our k6 test went from 739 to **1,290 requests/s**, with p95 latency down from 222 to **23 ms**. We piloted the app with 80 students.
-
-</details>
+[Explore eight hackathon problems and solutions →](https://github.com/BitsOfDanya/BitsOfDanya/blob/main/HACKS.md)
 
 <details>
-<summary><b>Client projects</b> · markets, video &amp; apps</summary>
-
-- **Farm cameras** · Cattle counting, feed deliveries and Telegram alerts using YOLO11, tracking and RTSP. I surveyed 17 cameras and designed the system for about 47.
-- **Marketplace research** · Built a Wildberries review pipeline that turns complaints into product recommendations. The pilot covered four listings with 19,231 reviews, including a 520-review sample for LLM analysis.
-- **Market risk** · I’m building a dashboard for a private investor to track news by ticker, monitor risk and compare forecasts with outcomes.
-- **Kareta** · Delivered a Flutter app with Firebase and a Flask backend for a gaming platform. Earlier work included Telegram bots, websites and a sneaker resale app.
-
-Client code stays private. [Ask me for a walkthrough](https://t.me/bits_of_danya).
-
-</details>
-
-<details>
-<summary><b>Hackathons &amp; mentoring</b> · 15+ prizes</summary>
-
-I captain **5bit** and have taken part in 25+ hackathons and olympiads.
+<summary><b>Competition results &amp; mentoring</b></summary>
 
 - **3rd, Leaders of Digital Transformation, Moscow** · I worked on ML and backend for Vena. We forecast incidents 6–72 hours ahead across 78 sites. Median time from a sensor event to a fresh forecast was **24 seconds**.
 - **2nd, CosmoHack** · For Littora I worked on ML and the full stack. We detected floating debris on Sentinel-2 imagery in **80 ms per tile on CPU** and forecast its drift for 72 hours.
 - **Digital Breakthrough** · National winner and three regional wins. I also served as a technical expert on RUTUBE’s video description challenge in 2024.
 - **AI Challenge 2026** · Mentored the student track across three ML cases.
 - **True Tech Hack** · LocalScript used a local LLM to generate Lua, check it with luac and repair failing code.
-
-I also built **Dozhim**, a chat assistant that turns text, voice notes and photos into orders and payment requests via YooKassa MCP.
+- **YooKassa MCP** · I built Dozhim, a chat assistant that turns text, voice notes and photos into orders and payment requests.
 
 Earlier highlights include the National Technology Olympiad, a Kurchatov Tournament win, 3rd at RLT.Hack and a grant for SmartBlood Test.
 
@@ -83,13 +85,13 @@ I'm studying Information Systems and Technologies at **Peter the Great St. Peter
 **Clients** · TypeScript, React, Next.js and Flutter.<br>
 **Operations** · Docker, Kubernetes, MLflow, Airflow, GitHub Actions, GitLab CI, Prometheus and Grafana.
 
-Russian · English B2 · German A2. Away from the keyboard, I play football and train at the gym.
+Languages I speak · English (B2), Russian (native) and German (A2).
 
 </details>
 
 ### After hours
 
-I make games and music apps. **Wave by Narrowbird** is my Flutter player for local files. It remembers your queue, even after a restart. [WildWorld](https://github.com/BitsOfDanya/WildWorld) is an earlier game I wrote in Python with Pygame.
+I built [WildWorld](https://github.com/BitsOfDanya/WildWorld) in Python with Pygame. These days I’m working on **Wave**, a Flutter player for my local music library.
 
 <picture>
   <source media="(max-width: 767px)" srcset="./assets/record-small.svg">
